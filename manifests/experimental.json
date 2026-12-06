@@ -1,44 +1,26 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.6.1",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.1/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.6.4",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.4/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "96883a8f51c057a40bb9654320910912f37e305b454b75548cff74661f12d42c",
-  "sizeBytes": 143036416,
-  "publishedAtUtc": "2026-12-05T17:45:08Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.1/experimental-history.json",
-  "notes": "В разделе «Оптимизация → Интерфейс» появилась галочка «Оптимизация звука (тест)». Настройка сохраняется, твик включается после входа в мир без окна терминала. У звукового твика и облегчённой сборки мусора теперь есть индикаторы состояния с подробностями по клику. При обновлении с 2026.12.5.1 игровой клиент можно оставить открытым.\r\n",
+  "sha256": "a2defbf0c4f1d7b9152fcf9f452700326562f6a9fad15d6f38159c1f9d9b62ca",
+  "sizeBytes": 143143936,
+  "publishedAtUtc": "2026-12-06T15:05:09Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.4/experimental-history.json",
+  "notes": "Один экспериментальный выпуск с изменениями, подготовленными после 2026.12.6.1.\nИсследование духов закрывает окно Лии после подтверждённого действия в бане и снимает ожидание после отменённого маршрута. Ремесло умеет докупать недостающие материалы в пределах включённого пользователем лимита.\nФалмари уточняют подход к кораллу и раковинам, возврат к Ману и выдачу следующего шага. Для Тото добавлено закрытие своей короткой реплики. Автонырок пока требует ручного действия. Для грибов 34138 и мешка Зова расширена диагностика.\nЗов читает доступные каналы, включая гильдейский, и учитывает подтверждённую ручную группу. Перед боями Острова и фракций проверяется выбранный дух. Виджет показывает прогресс фракций. Выход с гильдбазы ждёт подтверждения, автоотчёт о завершении клиента учитывает минидамп того же процесса.\nНативный модуль обновлён. После установки нужен перезаход в игру. Проверено на записанных кадрах и в офлайн-тестах.",
   "deltas": [
     {
-      "baseVersion": "2026.12.5.1",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.1/delta-2026.12.5.1-2026.12.6.1.json",
-      "fileName": "delta-2026.12.5.1-2026.12.6.1.json",
-      "sha256": "de802b1a06bff8045ef4150b771d367e2e36111bc43c4001899a5579669213eb"
-    },
-    {
-      "fileName": "delta-2026.12.4.7-2026.12.6.1.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.1/delta-2026.12.4.7-2026.12.6.1.json",
-      "sha256": "42af580232555f60850a038b9cd87b85112e215801e203387c9ca725bcbb24ee",
-      "baseVersion": "2026.12.4.7"
-    },
-    {
-      "fileName": "delta-2026.12.4.6-2026.12.6.1.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.1/delta-2026.12.4.6-2026.12.6.1.json",
-      "sha256": "b289a70c77a92a26b64a71c5eaf5447d35157d85949792b971433c430b56b55e",
-      "baseVersion": "2026.12.4.6"
-    },
-    {
-      "fileName": "delta-2026.12.4.5-2026.12.6.1.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.1/delta-2026.12.4.5-2026.12.6.1.json",
-      "sha256": "50b55b229fc71ab9c58cf77405be151f6399d70815e25e7fe2d5341f33feed9c",
-      "baseVersion": "2026.12.4.5"
+      "baseVersion": "2026.12.6.1",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.4/delta-2026.12.6.1-2026.12.6.4.json",
+      "fileName": "delta-2026.12.6.1-2026.12.6.4.json",
+      "sha256": "28f6d92efbb84d9df085316146128faf4b52b948194e2db09df4d79216379f91"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.5.1",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.1/delta-2026.12.5.1-2026.12.6.1.json",
-    "fileName": "delta-2026.12.5.1-2026.12.6.1.json",
-    "sha256": "de802b1a06bff8045ef4150b771d367e2e36111bc43c4001899a5579669213eb"
+    "baseVersion": "2026.12.6.1",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.4/delta-2026.12.6.1-2026.12.6.4.json",
+    "fileName": "delta-2026.12.6.1-2026.12.6.4.json",
+    "sha256": "28f6d92efbb84d9df085316146128faf4b52b948194e2db09df4d79216379f91"
   }
 }
