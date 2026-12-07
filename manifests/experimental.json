@@ -1,26 +1,32 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.6.4",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.4/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.7.1",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.1/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "a2defbf0c4f1d7b9152fcf9f452700326562f6a9fad15d6f38159c1f9d9b62ca",
-  "sizeBytes": 143143936,
-  "publishedAtUtc": "2026-12-06T15:05:09Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.4/experimental-history.json",
-  "notes": "Один экспериментальный выпуск с изменениями, подготовленными после 2026.12.6.1.\nИсследование духов закрывает окно Лии после подтверждённого действия в бане и снимает ожидание после отменённого маршрута. Ремесло умеет докупать недостающие материалы в пределах включённого пользователем лимита.\nФалмари уточняют подход к кораллу и раковинам, возврат к Ману и выдачу следующего шага. Для Тото добавлено закрытие своей короткой реплики. Автонырок пока требует ручного действия. Для грибов 34138 и мешка Зова расширена диагностика.\nЗов читает доступные каналы, включая гильдейский, и учитывает подтверждённую ручную группу. Перед боями Острова и фракций проверяется выбранный дух. Виджет показывает прогресс фракций. Выход с гильдбазы ждёт подтверждения, автоотчёт о завершении клиента учитывает минидамп того же процесса.\nНативный модуль обновлён. После установки нужен перезаход в игру. Проверено на записанных кадрах и в офлайн-тестах.",
+  "sha256": "66c1190cd321b7c90613c1b2c74870ccc1d9ff8ce4709d5ed1278b831d5a23ff",
+  "sizeBytes": 143171584,
+  "publishedAtUtc": "2026-12-07T07:11:23Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.1/experimental-history.json",
+  "notes": "Исправления по разбору сбоев 7 декабря: фракционные задания, Лия, Фалмари, Оплот, торговки, Зов и уведомления. Нативный модуль обновлён: после обновления нужен перезаход в игру. Вживую не проверено.",
   "deltas": [
     {
-      "baseVersion": "2026.12.6.1",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.4/delta-2026.12.6.1-2026.12.6.4.json",
-      "fileName": "delta-2026.12.6.1-2026.12.6.4.json",
-      "sha256": "28f6d92efbb84d9df085316146128faf4b52b948194e2db09df4d79216379f91"
+      "baseVersion": "2026.12.6.4",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.1/delta-2026.12.6.4-2026.12.7.1.json",
+      "fileName": "delta-2026.12.6.4-2026.12.7.1.json",
+      "sha256": "e297bf09b97754257038ccdeedf569885e9d538bbcc824b28f6f4dd2139155a4"
+    },
+    {
+      "fileName": "delta-2026.12.6.1-2026.12.7.1.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.1/delta-2026.12.6.1-2026.12.7.1.json",
+      "sha256": "4586b2933f41e30eb8850473ef5596c58029201ce59c38981da3f7e933de2e2a",
+      "baseVersion": "2026.12.6.1"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.6.1",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.6.4/delta-2026.12.6.1-2026.12.6.4.json",
-    "fileName": "delta-2026.12.6.1-2026.12.6.4.json",
-    "sha256": "28f6d92efbb84d9df085316146128faf4b52b948194e2db09df4d79216379f91"
+    "baseVersion": "2026.12.6.4",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.1/delta-2026.12.6.4-2026.12.7.1.json",
+    "fileName": "delta-2026.12.6.4-2026.12.7.1.json",
+    "sha256": "e297bf09b97754257038ccdeedf569885e9d538bbcc824b28f6f4dd2139155a4"
   }
 }
