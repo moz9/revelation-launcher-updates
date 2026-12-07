@@ -1,32 +1,38 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.7.1",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.1/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.7.2",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.2/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "66c1190cd321b7c90613c1b2c74870ccc1d9ff8ce4709d5ed1278b831d5a23ff",
-  "sizeBytes": 143171584,
-  "publishedAtUtc": "2026-12-07T07:11:23Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.1/experimental-history.json",
-  "notes": "Исправления по разбору сбоев 7 декабря: фракционные задания, Лия, Фалмари, Оплот, торговки, Зов и уведомления. Нативный модуль обновлён: после обновления нужен перезаход в игру. Вживую не проверено.",
+  "sha256": "87fe298e9509e2499683c7ed4d98ea7afcf8de8d87ffe41e3a9303d55c53414f",
+  "sizeBytes": 143182336,
+  "publishedAtUtc": "2026-12-07T10:31:56Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.2/experimental-history.json",
+  "notes": "Срочное исправление: остановленный наблюдатель маршрута Торговок больше не остаётся на навигаторе игры (сценарий вставал на Торговках, Острове отчаяния и Исследовании). Также карточка Оплота и признаки заплыва Фалмари. Нативный модуль обновлён: после обновления нужен перезаход в игру. Вживую не проверено.",
   "deltas": [
     {
-      "baseVersion": "2026.12.6.4",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.1/delta-2026.12.6.4-2026.12.7.1.json",
-      "fileName": "delta-2026.12.6.4-2026.12.7.1.json",
-      "sha256": "e297bf09b97754257038ccdeedf569885e9d538bbcc824b28f6f4dd2139155a4"
+      "baseVersion": "2026.12.7.1",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.2/delta-2026.12.7.1-2026.12.7.2.json",
+      "fileName": "delta-2026.12.7.1-2026.12.7.2.json",
+      "sha256": "d2c005853e5e7791e80d984e3f61cd7b990b5f1c7595f27d990cd133e5b42297"
     },
     {
-      "fileName": "delta-2026.12.6.1-2026.12.7.1.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.1/delta-2026.12.6.1-2026.12.7.1.json",
-      "sha256": "4586b2933f41e30eb8850473ef5596c58029201ce59c38981da3f7e933de2e2a",
+      "fileName": "delta-2026.12.6.4-2026.12.7.2.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.2/delta-2026.12.6.4-2026.12.7.2.json",
+      "sha256": "e577dae0a350b5cc1a0b0c2d5384cfb05b00310c4093aa8dce4955957efa24c2",
+      "baseVersion": "2026.12.6.4"
+    },
+    {
+      "fileName": "delta-2026.12.6.1-2026.12.7.2.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.2/delta-2026.12.6.1-2026.12.7.2.json",
+      "sha256": "c93079271514f71a4eddd3cf20b4cddb342be897a538c5b8f3f36f0a4fe52881",
       "baseVersion": "2026.12.6.1"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.6.4",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.1/delta-2026.12.6.4-2026.12.7.1.json",
-    "fileName": "delta-2026.12.6.4-2026.12.7.1.json",
-    "sha256": "e297bf09b97754257038ccdeedf569885e9d538bbcc824b28f6f4dd2139155a4"
+    "baseVersion": "2026.12.7.1",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.2/delta-2026.12.7.1-2026.12.7.2.json",
+    "fileName": "delta-2026.12.7.1-2026.12.7.2.json",
+    "sha256": "d2c005853e5e7791e80d984e3f61cd7b990b5f1c7595f27d990cd133e5b42297"
   }
 }
