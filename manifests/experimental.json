@@ -1,38 +1,38 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.7.3",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.3/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.7.4",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.4/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "e5d1a9a344862bb57c2fd3f2b10e7e8acfeb1eeaf04fcbc3c0b202b66b9b3a6d",
-  "sizeBytes": 143203840,
-  "publishedAtUtc": "2026-12-07T12:58:06Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.3/experimental-history.json",
-  "notes": "Фракционные задания: незавершённый заказ (например, Фалмари) больше не останавливает весь сценарий — очередь отпускает игру, и следующие этапы, включая Торговок, продолжаются. Нативный модуль не менялся: перезаход не нужен. Вживую не проверено.",
+  "sha256": "c7cc9f48b4f033a0b662efe149b6d5e178e16f14c206eb1255dba1ce531348d5",
+  "sizeBytes": 143162368,
+  "publishedAtUtc": "2026-12-07T13:23:36Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.4/experimental-history.json",
+  "notes": "Фалмари: если в игре остаётся открытым диалог, который лаунчер не может закрыть сам, задание через 45 секунд передаётся вам с причиной (NPC, расстояние, подтверждение прибытия), а сценарий идёт дальше, включая Торговок. Нативный модуль не менялся: перезаход не нужен. Вживую не проверено.",
   "deltas": [
     {
-      "baseVersion": "2026.12.7.2",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.3/delta-2026.12.7.2-2026.12.7.3.json",
-      "fileName": "delta-2026.12.7.2-2026.12.7.3.json",
-      "sha256": "bd3cdd064f1414db30e3794a24678ded0badac3a7312577dd174548d1b29c659"
+      "baseVersion": "2026.12.7.3",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.4/delta-2026.12.7.3-2026.12.7.4.json",
+      "fileName": "delta-2026.12.7.3-2026.12.7.4.json",
+      "sha256": "935dcb47035982d22d90311588e6330a053cd1849464a9dd0d1b84e9286876b9"
     },
     {
-      "fileName": "delta-2026.12.7.1-2026.12.7.3.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.3/delta-2026.12.7.1-2026.12.7.3.json",
-      "sha256": "5dd0e966b269f78eb132954995ee52c9bfa4c7856055f011197c49727edd346a",
+      "fileName": "delta-2026.12.7.2-2026.12.7.4.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.4/delta-2026.12.7.2-2026.12.7.4.json",
+      "sha256": "4d7767469326ed7714dbb0c00fcecd16d4f72632525fd5e85d625de8a12a9d26",
+      "baseVersion": "2026.12.7.2"
+    },
+    {
+      "fileName": "delta-2026.12.7.1-2026.12.7.4.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.4/delta-2026.12.7.1-2026.12.7.4.json",
+      "sha256": "eb62551497707d9c75d4937f79f7494e632456f44fd0f4dc862359c400fa868e",
       "baseVersion": "2026.12.7.1"
-    },
-    {
-      "fileName": "delta-2026.12.6.4-2026.12.7.3.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.3/delta-2026.12.6.4-2026.12.7.3.json",
-      "sha256": "2fa7d3cde4372a1f3f4e515071313e8e34b2ae6b1f4de2090d50d7f6d55b7963",
-      "baseVersion": "2026.12.6.4"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.7.2",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.3/delta-2026.12.7.2-2026.12.7.3.json",
-    "fileName": "delta-2026.12.7.2-2026.12.7.3.json",
-    "sha256": "bd3cdd064f1414db30e3794a24678ded0badac3a7312577dd174548d1b29c659"
+    "baseVersion": "2026.12.7.3",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.7.4/delta-2026.12.7.3-2026.12.7.4.json",
+    "fileName": "delta-2026.12.7.3-2026.12.7.4.json",
+    "sha256": "935dcb47035982d22d90311588e6330a053cd1849464a9dd0d1b84e9286876b9"
   }
 }
