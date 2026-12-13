@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.22",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.22/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.23",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.23/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "989c55a9db26bebb88a988c60bf08da0dd238e62862dfbc17d5e50c1c3cfea0a",
-  "sizeBytes": 143198720,
-  "publishedAtUtc": "2026-12-12T14:19:02Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.22/experimental-history.json",
-  "notes": "«Старт» открывается быстрее. Нажать «Релог» можно до завершения фоновых проверок.\n\nВ Башне духов появилась кнопка «Сохранить для фарма». Отряд сохраняется для конкретного персонажа и этажа. Если состав неполный, лаунчер проверит число мест на этаже и подберёт духов.\n\nВ Исследовании духов фоновый призыв больше не прерывает получение награды. Если запрос не успел уйти, лаунчер проверит это по журналу и данным игры.\n\n«Запустить за» сохраняет прогресс прежнего персонажа и останавливает его сценарий при смене персонажа. После долгой загрузки лаунчер продолжит проверять вход без повторного запуска игры.\n\nВ задании 34138 персонаж отходит от чужого ящика и проверяет, доступен ли свой.",
+  "sha256": "8bffbc8f50d94c4686acb22ec8671c268b08058e2f2339cd431d2829684602cc",
+  "sizeBytes": 143217152,
+  "publishedAtUtc": "2026-12-13T10:40:55Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.23/experimental-history.json",
+  "notes": "Исследование духов. После выхода из бани лаунчер снова может проложить путь к Лии за результатом исследования.\n\nФалмари. Для полива кораллов уточнены места посадки. Если у края камня нет подсказки «Святая вода», персонаж один раз меняет позицию.\n\nФракционные задания. Если путь к ящикам несколько раз не сдвинул персонажа с выступа у коралла, лаунчер использует контрольную точку. Рядом с чужим ящиком персонаж подбирает позицию для сбора своего.\n\nПри загрузке мира лаунчер ждёт появления персонажа перед проверкой комплекта снаряжения.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.21",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.22/delta-2026.12.9.21-2026.12.9.22.json",
-      "fileName": "delta-2026.12.9.21-2026.12.9.22.json",
-      "sha256": "5438e6de15df8d357dbf846b80195ec785d68647f5391396c209a77c578d3245"
+      "baseVersion": "2026.12.9.22",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.23/delta-2026.12.9.22-2026.12.9.23.json",
+      "fileName": "delta-2026.12.9.22-2026.12.9.23.json",
+      "sha256": "bc7154d32a7eacfbd3f41c348e024ca5928f2966dcb8ca2028b0c5801adb2de8"
     },
     {
-      "fileName": "delta-2026.12.9.20-2026.12.9.22.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.22/delta-2026.12.9.20-2026.12.9.22.json",
-      "sha256": "01a8a8c3ac6c253c8866a150df12c2c8b72a9723ed1a42037eb5c10b52f1dbc7",
+      "fileName": "delta-2026.12.9.21-2026.12.9.23.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.23/delta-2026.12.9.21-2026.12.9.23.json",
+      "sha256": "e74476d41311e3723c91489b19edaf0737e574d159cf09ea818c2f352f41b286",
+      "baseVersion": "2026.12.9.21"
+    },
+    {
+      "fileName": "delta-2026.12.9.20-2026.12.9.23.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.23/delta-2026.12.9.20-2026.12.9.23.json",
+      "sha256": "7ea7779c09a73dfc58e59b51846a25a9c824052ae873389812774813226c6931",
       "baseVersion": "2026.12.9.20"
     },
     {
-      "fileName": "delta-2026.12.9.19-2026.12.9.22.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.22/delta-2026.12.9.19-2026.12.9.22.json",
-      "sha256": "c7c0133cb5a58012fa8a2035e4bb740842ac38171588a1f464411b5be4813f6a",
+      "fileName": "delta-2026.12.9.19-2026.12.9.23.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.23/delta-2026.12.9.19-2026.12.9.23.json",
+      "sha256": "f8be6bcf7f692049ac5388452308c56a5ade4d8468c7184df11a5338c47f1161",
       "baseVersion": "2026.12.9.19"
-    },
-    {
-      "fileName": "delta-2026.12.9.18-2026.12.9.22.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.22/delta-2026.12.9.18-2026.12.9.22.json",
-      "sha256": "9711ca1d706c8209ed02070d116d2f2fb96fe25cf33d597512b513202d8fed55",
-      "baseVersion": "2026.12.9.18"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.21",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.22/delta-2026.12.9.21-2026.12.9.22.json",
-    "fileName": "delta-2026.12.9.21-2026.12.9.22.json",
-    "sha256": "5438e6de15df8d357dbf846b80195ec785d68647f5391396c209a77c578d3245"
+    "baseVersion": "2026.12.9.22",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.23/delta-2026.12.9.22-2026.12.9.23.json",
+    "fileName": "delta-2026.12.9.22-2026.12.9.23.json",
+    "sha256": "bc7154d32a7eacfbd3f41c348e024ca5928f2966dcb8ca2028b0c5801adb2de8"
   }
 }
