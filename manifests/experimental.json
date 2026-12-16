@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.33",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.34",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.34/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "be5e6e572ba8783a4b83b199435c8aec9ff534b85f3ce193042757b6e45d1b70",
-  "sizeBytes": 145408000,
-  "publishedAtUtc": "2026-12-16T03:03:29Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/experimental-history.json",
-  "notes": "Исправили маршруты к Лии, главе оплота и спекулянту, вход в баню и работу магазина оплота.\nНа Острове отчаяния персонаж подбирает души поблизости и проверяет остановку перед следующим действием.\n«Запустить за» ждёт завершения стартовой проверки и сообщает о входе персонажа.\nОбновили рецепты ремесла и сбор ресурсов для торговых поручений. Рыбалка пока выключена.\nОбщий сценарий пропускает гильдейские задания, если нет активной цепочки. Взять новую можно вручную в разделе «Ги-квест».\nИсправили переход из бани к оплоту и ожидание выхода с базы гильдии.\nПосле проверки календаря сценарий можно остановить, даже если игра не подтвердила отметку.\nЛимит отправки духов в исследование повышен до 40 000. При первом запуске меньший лимит вырастет до 40 000, больший сохранится. После обновления лимит можно снизить.\nПокупки материалов для крафта включены по умолчанию. Лимит на задание — 25 000 монет. Чтобы отключить закупку, сохраните 0.\nОбновили лимиты на припасы для исследования, торговых и гильдейских заданий. Исправили отказ магазина из-за неподдерживаемых валют.\nЕсли активной гильдейской цепочки нет, сценарий пропускает этот этап без повторных проверок.",
+  "sha256": "6002d7951c0650fa4a805409d8c98ed37034defd9b2a356fa8180ad40d5ff4e0",
+  "sizeBytes": 145463296,
+  "publishedAtUtc": "2026-12-16T06:03:06Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.34/experimental-history.json",
+  "notes": "Начатое задание остаётся первым в очереди. После Зова сценарий возвращается к нему.\nИсправили сдачу гильдейских заданий через новое окно Хмелля.\nПосле выхода с острова лаунчер заново проверяет путь к Лии.\nНа Чёрном рынке сценарий продолжает принятую волну.\nЕсли персонаж выпал из мира, а игра осталась открыта, лаунчер записывает ход восстановления и отправляет автоматический отчёт.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.30",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/delta-2026.12.9.30-2026.12.9.33.json",
-      "fileName": "delta-2026.12.9.30-2026.12.9.33.json",
-      "sha256": "fe7bdfc43cd95361844da2dc1b9d4a18f3b53c6010c2a9a3521d57390fb28987"
+      "baseVersion": "2026.12.9.33",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.34/delta-2026.12.9.33-2026.12.9.34.json",
+      "fileName": "delta-2026.12.9.33-2026.12.9.34.json",
+      "sha256": "c0b99ffde96604be54403dbe9555e202c52f950677725f21be9c09757270d068"
     },
     {
-      "fileName": "delta-2026.12.9.32-2026.12.9.33.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/delta-2026.12.9.32-2026.12.9.33.json",
-      "sha256": "f4f7cdc732048042c10649d3799038c0815778e57af382d59f3a9d3993c5f19c",
+      "fileName": "delta-2026.12.9.32-2026.12.9.34.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.34/delta-2026.12.9.32-2026.12.9.34.json",
+      "sha256": "dd5315744d5eb5a1244ff9bcc61a37895d38b9fb18e55c2b7c32079d50c7bb0a",
       "baseVersion": "2026.12.9.32"
     },
     {
-      "fileName": "delta-2026.12.9.31-2026.12.9.33.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/delta-2026.12.9.31-2026.12.9.33.json",
-      "sha256": "625932c2980fedce94d483299ce4396c62acb0345d0ae572e98bfd1d2787371d",
+      "fileName": "delta-2026.12.9.31-2026.12.9.34.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.34/delta-2026.12.9.31-2026.12.9.34.json",
+      "sha256": "6e9ac525b5b0a35b17f17a26ea5b4bac4f43ff6859564b059bba9bec7e51de20",
       "baseVersion": "2026.12.9.31"
     },
     {
-      "fileName": "delta-2026.12.9.29-2026.12.9.33.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/delta-2026.12.9.29-2026.12.9.33.json",
-      "sha256": "05e08b896c812a8ad504e67a6690eae6387a71e87a6bc72c6b3785bbbe323c78",
-      "baseVersion": "2026.12.9.29"
+      "fileName": "delta-2026.12.9.30-2026.12.9.34.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.34/delta-2026.12.9.30-2026.12.9.34.json",
+      "sha256": "081cba53792fd0cf285e18e59bb5d68a6444287c5b579e9d1cb925a0275e2c4a",
+      "baseVersion": "2026.12.9.30"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.30",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/delta-2026.12.9.30-2026.12.9.33.json",
-    "fileName": "delta-2026.12.9.30-2026.12.9.33.json",
-    "sha256": "fe7bdfc43cd95361844da2dc1b9d4a18f3b53c6010c2a9a3521d57390fb28987"
+    "baseVersion": "2026.12.9.33",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.34/delta-2026.12.9.33-2026.12.9.34.json",
+    "fileName": "delta-2026.12.9.33-2026.12.9.34.json",
+    "sha256": "c0b99ffde96604be54403dbe9555e202c52f950677725f21be9c09757270d068"
   }
 }
