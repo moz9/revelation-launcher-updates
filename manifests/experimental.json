@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.30",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.30/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.33",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "10cfb0a7fab7f898d17c8842e38fe626db1bf8f8058060639c9bb9e71a7bf0cc",
-  "sizeBytes": 145252352,
-  "publishedAtUtc": "2026-12-15T09:43:17Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.30/experimental-history.json",
-  "notes": "Поддержка клиента «Крылья судьбы» (сборка 783): лаунчер снова сам входит в игру, перезаходит и выполняет сценарии.\n\nПри запуске и перезаходе лаунчер больше не переписывает файлы клиента: обновлённый игрой tianyu.exe не подменяется старой резервной копией. Восстановление прежнего version.dll после PvP-режима больше не удаляет чужой игровой модуль.\nАвтовход в мир снова работает на новом окне выбора персонажа.\nВкладка «Брактеат» в разделе «Прочее» убрана: в игре камни бракта теперь разбираются на материал для нужных камней.\n\nНа новом клиенте пока не работают: вступление в чужие группы в «Зове», ремесло у торговцев и мастерская.",
+  "sha256": "be5e6e572ba8783a4b83b199435c8aec9ff534b85f3ce193042757b6e45d1b70",
+  "sizeBytes": 145408000,
+  "publishedAtUtc": "2026-12-16T03:03:29Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/experimental-history.json",
+  "notes": "Исправили маршруты к Лии, главе оплота и спекулянту, вход в баню и работу магазина оплота.\nНа Острове отчаяния персонаж подбирает души поблизости и проверяет остановку перед следующим действием.\n«Запустить за» ждёт завершения стартовой проверки и сообщает о входе персонажа.\nОбновили рецепты ремесла и сбор ресурсов для торговых поручений. Рыбалка пока выключена.\nОбщий сценарий пропускает гильдейские задания, если нет активной цепочки. Взять новую можно вручную в разделе «Ги-квест».\nИсправили переход из бани к оплоту и ожидание выхода с базы гильдии.\nПосле проверки календаря сценарий можно остановить, даже если игра не подтвердила отметку.\nЛимит отправки духов в исследование повышен до 40 000. При первом запуске меньший лимит вырастет до 40 000, больший сохранится. После обновления лимит можно снизить.\nПокупки материалов для крафта включены по умолчанию. Лимит на задание — 25 000 монет. Чтобы отключить закупку, сохраните 0.\nОбновили лимиты на припасы для исследования, торговых и гильдейских заданий. Исправили отказ магазина из-за неподдерживаемых валют.\nЕсли активной гильдейской цепочки нет, сценарий пропускает этот этап без повторных проверок.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.29",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.30/delta-2026.12.9.29-2026.12.9.30.json",
-      "fileName": "delta-2026.12.9.29-2026.12.9.30.json",
-      "sha256": "277e4fc9d05714ee0423c5d80a36327ce007876db01e77961dae00c2a2e1dccc"
+      "baseVersion": "2026.12.9.30",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/delta-2026.12.9.30-2026.12.9.33.json",
+      "fileName": "delta-2026.12.9.30-2026.12.9.33.json",
+      "sha256": "fe7bdfc43cd95361844da2dc1b9d4a18f3b53c6010c2a9a3521d57390fb28987"
     },
     {
-      "fileName": "delta-2026.12.9.28-2026.12.9.30.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.30/delta-2026.12.9.28-2026.12.9.30.json",
-      "sha256": "bba99d5e93bbd9cd1e0f3bfa5db2dd9a0a1dfb50719c007ab3b67dfd89dd3280",
-      "baseVersion": "2026.12.9.28"
+      "fileName": "delta-2026.12.9.32-2026.12.9.33.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/delta-2026.12.9.32-2026.12.9.33.json",
+      "sha256": "f4f7cdc732048042c10649d3799038c0815778e57af382d59f3a9d3993c5f19c",
+      "baseVersion": "2026.12.9.32"
     },
     {
-      "fileName": "delta-2026.12.9.27-2026.12.9.30.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.30/delta-2026.12.9.27-2026.12.9.30.json",
-      "sha256": "3276a0e0b6a2e75b007747af749382749df87532072da46c935ad7d77ebd0ce6",
-      "baseVersion": "2026.12.9.27"
+      "fileName": "delta-2026.12.9.31-2026.12.9.33.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/delta-2026.12.9.31-2026.12.9.33.json",
+      "sha256": "625932c2980fedce94d483299ce4396c62acb0345d0ae572e98bfd1d2787371d",
+      "baseVersion": "2026.12.9.31"
     },
     {
-      "fileName": "delta-2026.12.9.26-2026.12.9.30.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.30/delta-2026.12.9.26-2026.12.9.30.json",
-      "sha256": "1f1c569f161384648fcedb8a34169f6aff6fa7952087d24e922077cd60a0eb0d",
-      "baseVersion": "2026.12.9.26"
+      "fileName": "delta-2026.12.9.29-2026.12.9.33.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/delta-2026.12.9.29-2026.12.9.33.json",
+      "sha256": "05e08b896c812a8ad504e67a6690eae6387a71e87a6bc72c6b3785bbbe323c78",
+      "baseVersion": "2026.12.9.29"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.29",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.30/delta-2026.12.9.29-2026.12.9.30.json",
-    "fileName": "delta-2026.12.9.29-2026.12.9.30.json",
-    "sha256": "277e4fc9d05714ee0423c5d80a36327ce007876db01e77961dae00c2a2e1dccc"
+    "baseVersion": "2026.12.9.30",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.33/delta-2026.12.9.30-2026.12.9.33.json",
+    "fileName": "delta-2026.12.9.30-2026.12.9.33.json",
+    "sha256": "fe7bdfc43cd95361844da2dc1b9d4a18f3b53c6010c2a9a3521d57390fb28987"
   }
 }
