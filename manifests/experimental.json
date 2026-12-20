@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.48",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.48/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.49",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.49/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "00249e13616be6c1a9f26b9135dd1296ae6818fb155a2f4fcb87fcf67e9b73cb",
-  "sizeBytes": 145714176,
-  "publishedAtUtc": "2026-12-19T12:11:55Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.48/experimental-history.json",
-  "notes": "Исправлены зависания после маршрута к Лии и ложные сбои остановки гильдии; угощение в гильдии снова работает. Во время Зова духов выполняются календарь, награды за премиум и демоны. Временные сбои повторяются через 15–30 секунд вместо отсрочек на минуты; исследование больше не держит остальные этапы. Валькирия: стрелок в оплоте ждётся на земле, без полёта. Лучше выбор цели: недоступные цели бросаются, ищутся ближние. PvE-комплект снова переключается на клиенте 783. На главной все три кнопки игры видны всегда.",
+  "sha256": "1daf54a41f482323ad29ebe152a503c747be05c8739dd7dd5ea47562ad4cf55f",
+  "sizeBytes": 145771520,
+  "publishedAtUtc": "2026-12-20T08:05:03Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.49/experimental-history.json",
+  "notes": "Если у Лии не пришло подтверждение запроса помощи, лаунчер перепроверит припасы и продолжит другие задания, как только управление освободится. Уже полученный припас учитывается и после ручной отправки духов. Повторных запросов на тот же припас не будет.\nВ Оплоте исправили подтверждение следующего круга у главы, когда вы разрешили повторы. Общий сценарий не наследует это разрешение.\nВ тренировочных заданиях валькирии лаунчер отличает квестовую реплику от обычного разговора.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.47",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.48/delta-2026.12.9.47-2026.12.9.48.json",
-      "fileName": "delta-2026.12.9.47-2026.12.9.48.json",
-      "sha256": "47f141f4ea7982edd264bb36dac1f7bbaa2275cc8aa823360f9a1543529e765f"
+      "baseVersion": "2026.12.9.48",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.49/delta-2026.12.9.48-2026.12.9.49.json",
+      "fileName": "delta-2026.12.9.48-2026.12.9.49.json",
+      "sha256": "f87b4d1234d65e6757c788a8ef1c8ef048905db2ea93a47ad90b6b5d24ff5edb"
     },
     {
-      "fileName": "delta-2026.12.9.46-2026.12.9.48.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.48/delta-2026.12.9.46-2026.12.9.48.json",
-      "sha256": "e5c1d7af39008d011c6f65b966d9a1793c1f7fe571e7a0ad48bacdd93f275331",
+      "fileName": "delta-2026.12.9.47-2026.12.9.49.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.49/delta-2026.12.9.47-2026.12.9.49.json",
+      "sha256": "71c5d6ea4d90289d1b116216013972f37f32a55c0d826862c78e97e28206ebb7",
+      "baseVersion": "2026.12.9.47"
+    },
+    {
+      "fileName": "delta-2026.12.9.46-2026.12.9.49.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.49/delta-2026.12.9.46-2026.12.9.49.json",
+      "sha256": "d57a4547d46919f24c6ad39bdd06ed96f3955d2643c0bc6fd7e920ad2864021d",
       "baseVersion": "2026.12.9.46"
     },
     {
-      "fileName": "delta-2026.12.9.45-2026.12.9.48.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.48/delta-2026.12.9.45-2026.12.9.48.json",
-      "sha256": "57edc235856647664a9313f8ab6ccaee6bf3dc04117729a730802faa5b70d998",
+      "fileName": "delta-2026.12.9.45-2026.12.9.49.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.49/delta-2026.12.9.45-2026.12.9.49.json",
+      "sha256": "9697cd09b8742ad9a8993c066b4624302320ab97855910754528151be47de305",
       "baseVersion": "2026.12.9.45"
-    },
-    {
-      "fileName": "delta-2026.12.9.44-2026.12.9.48.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.48/delta-2026.12.9.44-2026.12.9.48.json",
-      "sha256": "19e9a23b480571e327bceb8d46b999f0ef5fa907d2a20718d29669f0cb8e1978",
-      "baseVersion": "2026.12.9.44"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.47",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.48/delta-2026.12.9.47-2026.12.9.48.json",
-    "fileName": "delta-2026.12.9.47-2026.12.9.48.json",
-    "sha256": "47f141f4ea7982edd264bb36dac1f7bbaa2275cc8aa823360f9a1543529e765f"
+    "baseVersion": "2026.12.9.48",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.49/delta-2026.12.9.48-2026.12.9.49.json",
+    "fileName": "delta-2026.12.9.48-2026.12.9.49.json",
+    "sha256": "f87b4d1234d65e6757c788a8ef1c8ef048905db2ea93a47ad90b6b5d24ff5edb"
   }
 }
