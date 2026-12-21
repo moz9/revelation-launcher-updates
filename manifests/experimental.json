@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.54",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.54/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.55",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.55/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "c5a003f0880bfa9b13677afcd9b636e0e9ae52874967167d78cdb645f4070723",
-  "sizeBytes": 145923584,
-  "publishedAtUtc": "2026-12-21T11:57:55Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.54/experimental-history.json",
-  "notes": "Восстановили запуск игры после обновления клиента 21 декабря. Торговки продолжают проверять источники материалов, если игра прислала пустое уведомление. Лаунчер подскажет, когда для изготовления требуется подтверждение привязки.",
+  "sha256": "c2ca36c0d12a30ac850b23316529e25a3b6d64607d015f07d07bf8a7e94e05fb",
+  "sizeBytes": 145931776,
+  "publishedAtUtc": "2026-12-21T16:40:45Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.55/experimental-history.json",
+  "notes": "Торговки дожидаются окончания боя перед сменой духа. Фоновый призыв больше не прерывает сдачу поручения. Если движение ещё заканчивается, лаунчер повторно проверяет маршрут перед остановкой.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.53",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.54/delta-2026.12.9.53-2026.12.9.54.json",
-      "fileName": "delta-2026.12.9.53-2026.12.9.54.json",
-      "sha256": "47d3920fac4b87e2364593e4fbab2f68ab7553e9cbfe211ca378c9624dbc8f40"
+      "baseVersion": "2026.12.9.54",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.55/delta-2026.12.9.54-2026.12.9.55.json",
+      "fileName": "delta-2026.12.9.54-2026.12.9.55.json",
+      "sha256": "6e6d0f8e19b5c5480a5101eccd68393dceac0fd061a9a6a0a961aae55b52505d"
     },
     {
-      "fileName": "delta-2026.12.9.52-2026.12.9.54.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.54/delta-2026.12.9.52-2026.12.9.54.json",
-      "sha256": "5df979356dbf328c4417b278f6f5ae309c6c4ee7e3181e9b67868c40c12ab4cf",
+      "fileName": "delta-2026.12.9.53-2026.12.9.55.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.55/delta-2026.12.9.53-2026.12.9.55.json",
+      "sha256": "801e7132781787f0de28014d9eac5750f845ad1416316dba0c8b6e3f213638b5",
+      "baseVersion": "2026.12.9.53"
+    },
+    {
+      "fileName": "delta-2026.12.9.52-2026.12.9.55.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.55/delta-2026.12.9.52-2026.12.9.55.json",
+      "sha256": "75cbba267da4b27cc05236b414dc27e8a11838ab060da7f4f8dfb2bad278de5f",
       "baseVersion": "2026.12.9.52"
     },
     {
-      "fileName": "delta-2026.12.9.51-2026.12.9.54.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.54/delta-2026.12.9.51-2026.12.9.54.json",
-      "sha256": "25024c39f721f2d94a09a17f9818d9a8f55b7e65112eb1299201408862f7acbc",
+      "fileName": "delta-2026.12.9.51-2026.12.9.55.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.55/delta-2026.12.9.51-2026.12.9.55.json",
+      "sha256": "b039ad289ce46ed23fe5a51e291b71fce40070c37916b803b82be999736bb066",
       "baseVersion": "2026.12.9.51"
-    },
-    {
-      "fileName": "delta-2026.12.9.50-2026.12.9.54.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.54/delta-2026.12.9.50-2026.12.9.54.json",
-      "sha256": "85adb3c0ba59d892edd91cf538503b2d1d69fff548a5565e19346a29bf8a459a",
-      "baseVersion": "2026.12.9.50"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.53",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.54/delta-2026.12.9.53-2026.12.9.54.json",
-    "fileName": "delta-2026.12.9.53-2026.12.9.54.json",
-    "sha256": "47d3920fac4b87e2364593e4fbab2f68ab7553e9cbfe211ca378c9624dbc8f40"
+    "baseVersion": "2026.12.9.54",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.55/delta-2026.12.9.54-2026.12.9.55.json",
+    "fileName": "delta-2026.12.9.54-2026.12.9.55.json",
+    "sha256": "6e6d0f8e19b5c5480a5101eccd68393dceac0fd061a9a6a0a961aae55b52505d"
   }
 }
