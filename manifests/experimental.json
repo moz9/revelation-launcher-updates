@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.62",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.62/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.63",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "66a98785829645564b270904bd796db3a5c21dfe84115601e875ef98a6227ea3",
-  "sizeBytes": 146076160,
-  "publishedAtUtc": "2026-12-23T02:37:02Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.62/experimental-history.json",
-  "notes": "Гильдейские квесты больше не останавливаются, если игра сдала задание сама в тот момент, когда лаунчер хотел перехватить управление: он ждёт следующего задания и продолжает. Для Валькирии добавлены ротации по клавишам («Прочее» → «Ротации»): PvE и PvP, в том числе «умные», которые сами подбирают следующее умение. Ротация держится выбранной цели, останавливается отдельной клавишей, повторным нажатием или Esc. По умолчанию они выключены. Автоматический прокаст на долгих целях исправлен.",
+  "sha256": "326108fabfc22771c1b57c015ca94a00f6526adfa21f4c5e08658092b7f0099c",
+  "sizeBytes": 146093568,
+  "publishedAtUtc": "2026-12-23T09:02:00Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/experimental-history.json",
+  "notes": "Лаунчер быстрее отдаёт команды игре и быстрее открывает разделы. Торговки и ремесло: если для предмета не хватает промежуточных деталей, лаунчер сначала делает их, а недостающие недорогие материалы докупает на аукционе в пределах ваших лимитов. В «Торговках» появился переключатель «Соглашаться на привязку результата» для крафта, по умолчанию он выключен. Исследование не застревает, если путь к Лие заглох: лаунчер строит его заново. Маг, друид и жнец одинаково грамотно бьют во всех активностях и не тратят ярость впустую, у жнеца появился свой порядок умений. Обычный бой в оплоте больше не закрывает игру при здоровье ниже 65 %. Старые журналы сжимаются без потерь. Раздел «Прочее» и вкладки «Актива» приведены к одному виду.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.61",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.62/delta-2026.12.9.61-2026.12.9.62.json",
-      "fileName": "delta-2026.12.9.61-2026.12.9.62.json",
-      "sha256": "62726b7edd56380a9a7457fd6cc159854414f8475b37a15024db8abecd973cdb"
+      "baseVersion": "2026.12.9.62",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/delta-2026.12.9.62-2026.12.9.63.json",
+      "fileName": "delta-2026.12.9.62-2026.12.9.63.json",
+      "sha256": "9c757ad14bb0c70231172c20b110f9d41b98f138c54f715c7389fb81997086fe"
     },
     {
-      "fileName": "delta-2026.12.9.60-2026.12.9.62.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.62/delta-2026.12.9.60-2026.12.9.62.json",
-      "sha256": "0d9c160946e1ad7e39c759e50e22b25a00a571cb7c9adc71145a9f2710afe105",
+      "fileName": "delta-2026.12.9.61-2026.12.9.63.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/delta-2026.12.9.61-2026.12.9.63.json",
+      "sha256": "aeec754826d5c853fb9180190afd3f91fd8a979c132886bd69f7024e554ce9f2",
+      "baseVersion": "2026.12.9.61"
+    },
+    {
+      "fileName": "delta-2026.12.9.60-2026.12.9.63.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/delta-2026.12.9.60-2026.12.9.63.json",
+      "sha256": "d0b692f2a97799f8af4e90c193a0b550b7ce149f9afce6620695a180fbf44c80",
       "baseVersion": "2026.12.9.60"
     },
     {
-      "fileName": "delta-2026.12.9.59-2026.12.9.62.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.62/delta-2026.12.9.59-2026.12.9.62.json",
-      "sha256": "265fd08168e3a3620ce82137446693d1bfca4b95ee041f4f68f14ffd9f9815ba",
+      "fileName": "delta-2026.12.9.59-2026.12.9.63.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/delta-2026.12.9.59-2026.12.9.63.json",
+      "sha256": "dbedfc2699377ec46e1ed279efdb03c97bd65d1d5989bd30ebcaf7976ac775e4",
       "baseVersion": "2026.12.9.59"
-    },
-    {
-      "fileName": "delta-2026.12.9.57-2026.12.9.62.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.62/delta-2026.12.9.57-2026.12.9.62.json",
-      "sha256": "88dd72f95159345e350ed14effc337978aa77b2a85cdb88f15b870c113f0e9c5",
-      "baseVersion": "2026.12.9.57"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.61",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.62/delta-2026.12.9.61-2026.12.9.62.json",
-    "fileName": "delta-2026.12.9.61-2026.12.9.62.json",
-    "sha256": "62726b7edd56380a9a7457fd6cc159854414f8475b37a15024db8abecd973cdb"
+    "baseVersion": "2026.12.9.62",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/delta-2026.12.9.62-2026.12.9.63.json",
+    "fileName": "delta-2026.12.9.62-2026.12.9.63.json",
+    "sha256": "9c757ad14bb0c70231172c20b110f9d41b98f138c54f715c7389fb81997086fe"
   }
 }
