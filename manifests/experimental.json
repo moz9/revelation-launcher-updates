@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.63",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.64",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.64/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "326108fabfc22771c1b57c015ca94a00f6526adfa21f4c5e08658092b7f0099c",
-  "sizeBytes": 146093568,
-  "publishedAtUtc": "2026-12-23T09:02:00Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/experimental-history.json",
-  "notes": "Лаунчер быстрее отдаёт команды игре и быстрее открывает разделы. Торговки и ремесло: если для предмета не хватает промежуточных деталей, лаунчер сначала делает их, а недостающие недорогие материалы докупает на аукционе в пределах ваших лимитов. В «Торговках» появился переключатель «Соглашаться на привязку результата» для крафта, по умолчанию он выключен. Исследование не застревает, если путь к Лие заглох: лаунчер строит его заново. Маг, друид и жнец одинаково грамотно бьют во всех активностях и не тратят ярость впустую, у жнеца появился свой порядок умений. Обычный бой в оплоте больше не закрывает игру при здоровье ниже 65 %. Старые журналы сжимаются без потерь. Раздел «Прочее» и вкладки «Актива» приведены к одному виду.",
+  "sha256": "8c1df618f5abb5e6312a5632d83549d1f5518d0564afb4f71e2582a0a6ab7b24",
+  "sizeBytes": 146151936,
+  "publishedAtUtc": "2026-12-24T01:40:35Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.64/experimental-history.json",
+  "notes": "Если до получателя задания не дойти, лаунчер теперь берёт платный телепорт, а не останавливается: на «Острове отчаяния», в «Торговках» и в заказах фракций. Сначала он пробует бесплатный телепорт, потом тратит перо, а если перьев нет, бронзовые перья по цене игры. Останавливается, только если телепорты идут подряд, а задание не двигается. В «Торговках» «Соглашаться на привязку результата» теперь включено по умолчанию: лаунчер делает и те предметы, которые после крафта привязываются к персонажу. Переключатель можно выключить. Награды за активность, в том числе за 100 очков, забираются и после запуска с отдельных вкладок, а не только после общего сценария.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.62",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/delta-2026.12.9.62-2026.12.9.63.json",
-      "fileName": "delta-2026.12.9.62-2026.12.9.63.json",
-      "sha256": "9c757ad14bb0c70231172c20b110f9d41b98f138c54f715c7389fb81997086fe"
+      "baseVersion": "2026.12.9.63",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.64/delta-2026.12.9.63-2026.12.9.64.json",
+      "fileName": "delta-2026.12.9.63-2026.12.9.64.json",
+      "sha256": "2dc575fb6ab171d0c4180eca0e9bae7ca010cb7be7bedda3c3dbc282b2909cfe"
     },
     {
-      "fileName": "delta-2026.12.9.61-2026.12.9.63.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/delta-2026.12.9.61-2026.12.9.63.json",
-      "sha256": "aeec754826d5c853fb9180190afd3f91fd8a979c132886bd69f7024e554ce9f2",
+      "fileName": "delta-2026.12.9.62-2026.12.9.64.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.64/delta-2026.12.9.62-2026.12.9.64.json",
+      "sha256": "34e0c12d92081f68ccde470c646c30a067ae1e98615dc9f7c5557f991264561b",
+      "baseVersion": "2026.12.9.62"
+    },
+    {
+      "fileName": "delta-2026.12.9.61-2026.12.9.64.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.64/delta-2026.12.9.61-2026.12.9.64.json",
+      "sha256": "fdc324ba0c8a2a0f99eb277e6ec4451e46e38834a5bfa0b8e2b652cb61fc3379",
       "baseVersion": "2026.12.9.61"
     },
     {
-      "fileName": "delta-2026.12.9.60-2026.12.9.63.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/delta-2026.12.9.60-2026.12.9.63.json",
-      "sha256": "d0b692f2a97799f8af4e90c193a0b550b7ce149f9afce6620695a180fbf44c80",
+      "fileName": "delta-2026.12.9.60-2026.12.9.64.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.64/delta-2026.12.9.60-2026.12.9.64.json",
+      "sha256": "d4a7630944b13bd9456d8defa431118a463fc7660a9caa9a68dd69650abe58d2",
       "baseVersion": "2026.12.9.60"
-    },
-    {
-      "fileName": "delta-2026.12.9.59-2026.12.9.63.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/delta-2026.12.9.59-2026.12.9.63.json",
-      "sha256": "dbedfc2699377ec46e1ed279efdb03c97bd65d1d5989bd30ebcaf7976ac775e4",
-      "baseVersion": "2026.12.9.59"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.62",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.63/delta-2026.12.9.62-2026.12.9.63.json",
-    "fileName": "delta-2026.12.9.62-2026.12.9.63.json",
-    "sha256": "9c757ad14bb0c70231172c20b110f9d41b98f138c54f715c7389fb81997086fe"
+    "baseVersion": "2026.12.9.63",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.64/delta-2026.12.9.63-2026.12.9.64.json",
+    "fileName": "delta-2026.12.9.63-2026.12.9.64.json",
+    "sha256": "2dc575fb6ab171d0c4180eca0e9bae7ca010cb7be7bedda3c3dbc282b2909cfe"
   }
 }
