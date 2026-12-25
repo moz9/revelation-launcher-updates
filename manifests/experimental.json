@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.67",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.67/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.68",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.68/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "8a6482033730c459a05d3b8e570aac3d5e30b20328f7c46ff3993383094a06aa",
-  "sizeBytes": 146564096,
-  "publishedAtUtc": "2026-12-24T16:39:54Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.67/experimental-history.json",
-  "notes": "Кораллы фалмари: лаунчер теперь подлетает к ним на нужной высоте. Раньше он залетал слишком высоко, и игра не показывала «Святая вода»; если подсказки всё же нет, он отлетит в сторону и зайдёт сбоку. Пауза и «Стоп» останавливают персонажа, даже если он идёт по маршруту другого шага: раньше сценарий мог зависнуть на «Остановка не подтверждена». Валькирия: умный прокаст и автопилот набирают пять перьев вместо четырёх, перед прокастом персонаж поворачивается к цели, а «Великий суд» приземляется в полутора-двух метрах перед ней, а не в её центр. Рядом с боссом подземелья взлёт может остаться и с четырьмя перьями: «Росчерк тени» и «Великий суд» берегутся для уклонения. Автопилот отдыхает перед боем, пережидает оглушение и продолжает с того же места, бьёт мобов рядом с боссом ротацией. Сообщения «Автосвязывание включено» и «Связано» стали крупными и зелёными, все сообщения можно отключить одной галочкой. Страница «Ротации» разбита на группы, которые сворачиваются. Перья, прыжок и автопилот проверены на манекене; подлёт к кораллам, автопилот в подземелье и связывание настоящего босса в игре ещё не проверены.",
+  "sha256": "a232db8c3545775954d9defa056e18b84f7b111a1280420164fa8d3eb2654474",
+  "sizeBytes": 146597376,
+  "publishedAtUtc": "2026-12-25T02:35:12Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.68/experimental-history.json",
+  "notes": "Квесты с мобами проходят быстрее: игровой модуль теперь сам ведёт бой между командами лаунчера, поэтому персонаж не ждёт около секунды после каждого шага. Это касается оплотов, квестов фракций, обычных квестов и чёрного рынка. Если до цели не достаёт дальнее умение, а ближние готовы, персонаж подходит и бьёт ими. В оплотах лаунчер выключает автоквест игры на время боя и не включает его между мобами: раньше автоквест мешал и бить, и подходить. Если игра переключила отслеживание на «тренировку Валькирии», лаунчер возвращает ежедневное задание, а не стоит без дела. Чёрный рынок больше не прерывает охоту с сообщением про «остановку подлёта над дроном». Валькирия, автопилот и умный прокаст: умения идут и при зажатых Ctrl, Alt и Shift; прокаст продолжается по дороге к следующему мобу, если умение уже достаёт; с высоты персонаж спускается к цели «Пикированием». Моб с отражением магии больше не останавливает удары, которые до него не достают; рядом с такой группой автопилот отходит один раз и ждёт, а не бегает туда и обратно. Лечение перед неуязвимостью обрывается, чтобы неуязвимость срабатывала сразу. В открытом мире автопилот выходит из оглушения. Кораллы Фалмари: лаунчер больше не останавливается, когда персонаж уже долетел до выступа со «Святой водой», а перед взлётом у Ману сначала слезает с маунта. В журнал добавлены причины пауз и записи о том, кто и чем ударил персонажа.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.66",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.67/delta-2026.12.9.66-2026.12.9.67.json",
-      "fileName": "delta-2026.12.9.66-2026.12.9.67.json",
-      "sha256": "247d21d5c9218fc1021caea5728e8897d4d7338288c53f68280f7bb578eab034"
+      "baseVersion": "2026.12.9.67",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.68/delta-2026.12.9.67-2026.12.9.68.json",
+      "fileName": "delta-2026.12.9.67-2026.12.9.68.json",
+      "sha256": "66a4138ceb19c50ee574e7119a3900bd6c2d3a483ae5db3e41897496572188a5"
     },
     {
-      "fileName": "delta-2026.12.9.65-2026.12.9.67.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.67/delta-2026.12.9.65-2026.12.9.67.json",
-      "sha256": "0b01b5cdd334754907da8e502de1dc85abc771601d674ffd73fbe0687d3beae5",
+      "fileName": "delta-2026.12.9.66-2026.12.9.68.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.68/delta-2026.12.9.66-2026.12.9.68.json",
+      "sha256": "1d31406f1e271768a2241bc188e6861a38c5421398a2f0bba3d14e14138cdbc0",
+      "baseVersion": "2026.12.9.66"
+    },
+    {
+      "fileName": "delta-2026.12.9.65-2026.12.9.68.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.68/delta-2026.12.9.65-2026.12.9.68.json",
+      "sha256": "4ec898cd4c2a93a4a8a568de0431c238608f4894771a887cc5d0b177128914af",
       "baseVersion": "2026.12.9.65"
     },
     {
-      "fileName": "delta-2026.12.9.64-2026.12.9.67.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.67/delta-2026.12.9.64-2026.12.9.67.json",
-      "sha256": "b1603ab1e8d12d7261886ae945f561b57b185f4e8a6eb13266c76af5f42ed7a8",
+      "fileName": "delta-2026.12.9.64-2026.12.9.68.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.68/delta-2026.12.9.64-2026.12.9.68.json",
+      "sha256": "ebc8d8915ecf7d411e863b5a0defd2e888fe05de1c2caa8c79587019a0a018f8",
       "baseVersion": "2026.12.9.64"
-    },
-    {
-      "fileName": "delta-2026.12.9.63-2026.12.9.67.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.67/delta-2026.12.9.63-2026.12.9.67.json",
-      "sha256": "d59a4e89c74ddfe50ae5ad38c29fce07e7c979307fa29f9543e7d4c65cb49f30",
-      "baseVersion": "2026.12.9.63"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.66",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.67/delta-2026.12.9.66-2026.12.9.67.json",
-    "fileName": "delta-2026.12.9.66-2026.12.9.67.json",
-    "sha256": "247d21d5c9218fc1021caea5728e8897d4d7338288c53f68280f7bb578eab034"
+    "baseVersion": "2026.12.9.67",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.68/delta-2026.12.9.67-2026.12.9.68.json",
+    "fileName": "delta-2026.12.9.67-2026.12.9.68.json",
+    "sha256": "66a4138ceb19c50ee574e7119a3900bd6c2d3a483ae5db3e41897496572188a5"
   }
 }
