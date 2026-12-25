@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.69",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.69/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.70",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.70/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "13feffe32cb2bf2a7f71b485343868b25465769a5140825f1a7727ea8daf707c",
-  "sizeBytes": 146598400,
-  "publishedAtUtc": "2026-12-25T07:32:44Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.69/experimental-history.json",
-  "notes": "Автопилот стал выживать лучше: он уходит из опасных зон, которые игра рисует на полу, следит за движущимися полосами и шарами и считает рывки по выносливости, поэтому нажатия больше не пропадают. Рывки он бережёт для сильных ударов, а если их не осталось, уходит от молнии пешком. Возле моба со слабым отражением урона автопилот больше не стоит без дела, а бьёт, пока это безопасно. Монстра, который воскрешает остальных, он убивает первым, а «Кражу жизни» лечит заранее. Одинокого спящего стража автопилот начинает бить с большего расстояния. Остров отчаяния: если пришлось отойти к интенданту из-за кентавра или ударов без урона, персонаж дожидается конца боя, восстанавливает здоровье и сам возвращается к охоте, до двух раз за шаг. Раньше шаг на этом останавливался. Команды лаунчера больше не теряются, пока работают ротации, автопилот или слежение за боссом. Раньше из-за этого план мог внезапно остановиться без ответа игры, а красные конверты проверялись с опозданием. Если игра всё же не ответит на чтение башни, лаунчер повторит его и при неудаче отложит только башню, а не весь план. Гильдейские задания: если автоквест игры включён, но персонаж полминуты стоит вдали от цели, лаунчер останавливает его и запускает заново, а если это не помогло, ведёт к цели сам. Раньше персонаж мог простоять так больше десяти минут. Исследование: журнал персонажа теперь сам убирает старые записи. Раньше он за пару месяцев заполнялся до предела, и исследование переставало выполняться совсем. Если игра запущена не через лаунчер, сообщение теперь прямо говорит об этом и подсказывает, что сделать.",
+  "sha256": "4a2dd7618b8a49e8bc1c80fcbf05cf9b3742d1e6696f6c6ca97af2b01177aca1",
+  "sizeBytes": 146594304,
+  "publishedAtUtc": "2026-12-25T09:45:17Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.70/experimental-history.json",
+  "notes": "Остров отчаяния: теперь персонаж сражается там в PvP-комплекте, потому что PvE-бонусы на острове не работают. Лаунчер переодевает его перед охотой, а после острова возвращает прежний комплект. На вкладке «Остров» для каждого персонажа можно выбрать PvP-комплект, PvE-комплект или вариант «Не переодеваться». Первого призрака персонаж всегда бьёт одного. Дальше лаунчер смотрит, сколько здоровья на это ушло: сильный персонаж берёт сразу двоих или троих, слабый и дальше бьёт по одному, выбирает призрака подальше от остальных и восстанавливает здоровье перед каждым новым. Раньше все цепляли троих сразу, и слабые персонажи отступали или погибали. Фракционные задания: «Медвежьи услуги» больше не останавливаются с сообщением «Не удалось подтвердить диалог». Лаунчер ждёт, пока персонаж приземлится у метки, и только потом применяет предмет, а обычный разговор у выдающего закрывает сам.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.68",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.69/delta-2026.12.9.68-2026.12.9.69.json",
-      "fileName": "delta-2026.12.9.68-2026.12.9.69.json",
-      "sha256": "3b4678e1112f5bdfde69b679f4e3f18e25c7c461f956d9f7ea22d471aa4dd341"
+      "baseVersion": "2026.12.9.69",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.70/delta-2026.12.9.69-2026.12.9.70.json",
+      "fileName": "delta-2026.12.9.69-2026.12.9.70.json",
+      "sha256": "0047e37f2399deb2b61c2668ceb979af8adb8abc8c66e906e0252f0c5541c7b0"
     },
     {
-      "fileName": "delta-2026.12.9.67-2026.12.9.69.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.69/delta-2026.12.9.67-2026.12.9.69.json",
-      "sha256": "9fc0ecc13ed9a3251c5eef4dab1a40a134420cb50be2559cd16c8b85f115f338",
+      "fileName": "delta-2026.12.9.68-2026.12.9.70.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.70/delta-2026.12.9.68-2026.12.9.70.json",
+      "sha256": "46fbcb9ebdb9d70047a08755774b5e95456d697a13a0f1d79f85b5205b1e225a",
+      "baseVersion": "2026.12.9.68"
+    },
+    {
+      "fileName": "delta-2026.12.9.67-2026.12.9.70.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.70/delta-2026.12.9.67-2026.12.9.70.json",
+      "sha256": "2eef67fca3ff69a9ad80437f792d49282fc35d026a7390652a3d1d57af2be4a5",
       "baseVersion": "2026.12.9.67"
     },
     {
-      "fileName": "delta-2026.12.9.66-2026.12.9.69.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.69/delta-2026.12.9.66-2026.12.9.69.json",
-      "sha256": "df22d1b452b26ff2bd0d8242e982b086e9dc61225b821c3c0ac63e4b4e9f0908",
+      "fileName": "delta-2026.12.9.66-2026.12.9.70.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.70/delta-2026.12.9.66-2026.12.9.70.json",
+      "sha256": "55625923edfe90bd820c6d49411f2b0d6b0d079ec0f1c2fd93baf216c2dd38b5",
       "baseVersion": "2026.12.9.66"
-    },
-    {
-      "fileName": "delta-2026.12.9.65-2026.12.9.69.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.69/delta-2026.12.9.65-2026.12.9.69.json",
-      "sha256": "b114bdd671d537e96b7edd4031de0ee388b2958b47a222295da4fc199affee42",
-      "baseVersion": "2026.12.9.65"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.68",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.69/delta-2026.12.9.68-2026.12.9.69.json",
-    "fileName": "delta-2026.12.9.68-2026.12.9.69.json",
-    "sha256": "3b4678e1112f5bdfde69b679f4e3f18e25c7c461f956d9f7ea22d471aa4dd341"
+    "baseVersion": "2026.12.9.69",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.70/delta-2026.12.9.69-2026.12.9.70.json",
+    "fileName": "delta-2026.12.9.69-2026.12.9.70.json",
+    "sha256": "0047e37f2399deb2b61c2668ceb979af8adb8abc8c66e906e0252f0c5541c7b0"
   }
 }
