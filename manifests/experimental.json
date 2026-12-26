@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.71",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.71/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.72",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.72/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "9748236123cf8d15d1e8f0f0c9b40328e8daa6bea223b1492da379a6aa9f74ec",
-  "sizeBytes": 146590208,
-  "publishedAtUtc": "2026-12-25T11:28:06Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.71/experimental-history.json",
-  "notes": "Исследование духов: по дороге к Лии персонаж мог упереться в препятствие и долго кружить на одном месте, а сценарий из-за этого останавливался. Теперь лаунчер замечает это примерно через 45 секунд, отменяет маршрут, нажимает бесплатную «Контрольную точку» и ведёт персонажа к Лии заново. Если «Контрольная точка» недоступна, он пробует другие способы: ссылку из «Пути воина», а затем карту.",
+  "sha256": "bf7e9d3097c916f041f6617039a8661af29c6aa454dff0739d775dd03398b8b1",
+  "sizeBytes": 146652160,
+  "publishedAtUtc": "2026-12-26T09:13:01Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.72/experimental-history.json",
+  "notes": "Гильдейские задания: персонаж мог стоять рядом с мобом и не бить его сам, потому что после обновления игры штатный автоквест подводит к цели, но умения не нажимает. Теперь лаунчер сразу забирает бой и бьёт сам, для любого класса. «Время в игре»: таймерные яйца забираются и во время общего сценария; если игра не ответила на запрос, через минуту он повторится. Группа: после неотвеченной заявки игра помнит номер чужой группы, и лаунчер считал состав неизвестным: не вёл в Зове и откладывал награды активности. Теперь он верит составу самого персонажа. Зов: имеющийся в сумке сок больше не считается ошибкой на старте. Зов: если телепорт к Гюрену для сдачи недоступен, лаунчер теперь доезжает сам, а не бросает сдачу. Башня духов: на медленном ПК этаж загружается дольше, чем лаунчер ждал; теперь он ждёт загрузку до 2,5 минут, а если нажатие не сработало, повторяет его. Если башню пройти не удалось, персонаж выходит из неё, и остальные активности продолжаются. Кораллы Фалмари: если нажатие «Святой воды» сверху только посадило персонажа, лаунчер нажмёт её ещё раз стоя.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.70",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.71/delta-2026.12.9.70-2026.12.9.71.json",
-      "fileName": "delta-2026.12.9.70-2026.12.9.71.json",
-      "sha256": "93ab6563082182d9f013eeafb2a9ea01f9e42a995a2536ed02d5b13d077709be"
+      "baseVersion": "2026.12.9.71",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.72/delta-2026.12.9.71-2026.12.9.72.json",
+      "fileName": "delta-2026.12.9.71-2026.12.9.72.json",
+      "sha256": "9718c5b695b338ba75d5a1cf61006f93fc18cd659e4513f9c18c4bdef81a4de5"
     },
     {
-      "fileName": "delta-2026.12.9.69-2026.12.9.71.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.71/delta-2026.12.9.69-2026.12.9.71.json",
-      "sha256": "1863527fb3278afbbcb7e89a2e927ad47761a72b9c4fb266c805b4fa3d1c05f4",
+      "fileName": "delta-2026.12.9.70-2026.12.9.72.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.72/delta-2026.12.9.70-2026.12.9.72.json",
+      "sha256": "0d33927d55164e784e7989309075367fd2336349d84a7320771299b3ce77bc76",
+      "baseVersion": "2026.12.9.70"
+    },
+    {
+      "fileName": "delta-2026.12.9.69-2026.12.9.72.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.72/delta-2026.12.9.69-2026.12.9.72.json",
+      "sha256": "e50f78ada746d838ab4be6127e5f9b377bcc6fbf9ddb2b8c1ca80e81c9581665",
       "baseVersion": "2026.12.9.69"
     },
     {
-      "fileName": "delta-2026.12.9.68-2026.12.9.71.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.71/delta-2026.12.9.68-2026.12.9.71.json",
-      "sha256": "da6b1b1b7374c63cb6f768e96c896bf280abd9b40523788ccfa7c2c79eafa368",
+      "fileName": "delta-2026.12.9.68-2026.12.9.72.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.72/delta-2026.12.9.68-2026.12.9.72.json",
+      "sha256": "17b196e8d9478bab024f4b8c9c8b041f33972838f9b8ab5ba4351a99d5f522cc",
       "baseVersion": "2026.12.9.68"
-    },
-    {
-      "fileName": "delta-2026.12.9.67-2026.12.9.71.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.71/delta-2026.12.9.67-2026.12.9.71.json",
-      "sha256": "b64242ce79549c712c3c911d25069c56f22492f1b4979924f3fcf953210a3467",
-      "baseVersion": "2026.12.9.67"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.70",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.71/delta-2026.12.9.70-2026.12.9.71.json",
-    "fileName": "delta-2026.12.9.70-2026.12.9.71.json",
-    "sha256": "93ab6563082182d9f013eeafb2a9ea01f9e42a995a2536ed02d5b13d077709be"
+    "baseVersion": "2026.12.9.71",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.72/delta-2026.12.9.71-2026.12.9.72.json",
+    "fileName": "delta-2026.12.9.71-2026.12.9.72.json",
+    "sha256": "9718c5b695b338ba75d5a1cf61006f93fc18cd659e4513f9c18c4bdef81a4de5"
   }
 }
