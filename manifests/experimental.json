@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.76",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.76/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.77",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.77/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "5608f20d2f1b7d2086759945e98162405ff913188565aa97fc9c80564c3e6c96",
-  "sizeBytes": 146754048,
-  "publishedAtUtc": "2026-12-27T15:03:26Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.76/experimental-history.json",
-  "notes": "Вход в игру: если игровой сервер не принимает вход, лаунчер больше не сдаётся после двух попыток за минуту. Он закрывает клиент и пробует снова до пяти раз с растущими паузами, всего около десяти минут, и всё это время пишет, что происходит; Stop прекращает ожидание. Если игра показывает причину отказа, лаунчер её прочитает и покажет. Так же теперь работает релог. Раньше при выборе персонажа лаунчер писал «Игровой модуль не подтвердил вход», а в отчёт попадало «Игра закрылась без команды», хотя закрывал её он сам. Если сервер долго держит вход, лаунчер подскажет закрыть игру с этим аккаунтом на другом компьютере. Главный экран: всё помещается в окно обычного размера, даже когда сверху показано уведомление. Кнопка принудительного закрытия игры и VK Play теперь называется «Закрыть всё» и стоит рядом с остальными кнопками игры.",
+  "sha256": "3f3368c4d50fe0b4c1e6c7c1f5b6112776c9bc00706fe7b9c5ecf6e38c093bf2",
+  "sizeBytes": 146749440,
+  "publishedAtUtc": "2026-12-27T19:06:46Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.77/experimental-history.json",
+  "notes": "Обрыв связи: если игра теряет соединение с сервером и закрывается сама, лаунчер теперь так и пишет и показывает текст, который вывела игра. Раньше в отчёт попадало «Игра закрылась без команды, причина неизвестна», и обрыв нельзя было отличить от вылета. В отчёте также будут карта, время после входа на неё и время до закрытия. Отдельно отмечаются переход на другой сервер, выход из мира и закрытие, при котором персонаж до конца был в мире. Остановленная команда больше не показывается как ошибка на английском языке: вместо «A task was canceled.» лаунчер пишет «Остановлено. Действие отменено.»",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.75",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.76/delta-2026.12.9.75-2026.12.9.76.json",
-      "fileName": "delta-2026.12.9.75-2026.12.9.76.json",
-      "sha256": "81d3d9773e37ab6fa55cb5ffbb9e486854f747d73609c4fa7dd651a97dd2feac"
+      "baseVersion": "2026.12.9.76",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.77/delta-2026.12.9.76-2026.12.9.77.json",
+      "fileName": "delta-2026.12.9.76-2026.12.9.77.json",
+      "sha256": "df3b0494559ffdc20c0ff72ab8ce818c19573384874327ce98eddc8a4050099c"
     },
     {
-      "fileName": "delta-2026.12.9.74-2026.12.9.76.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.76/delta-2026.12.9.74-2026.12.9.76.json",
-      "sha256": "9c7314f004b0e2076ab1f0c03abbb9056bcc72e7329854e02b6f99edf349eb0c",
+      "fileName": "delta-2026.12.9.75-2026.12.9.77.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.77/delta-2026.12.9.75-2026.12.9.77.json",
+      "sha256": "8b7c0f1b48c7a10ffe4d9432eccef475c3a836dfdc045a9123b5a9cc8cb154b0",
+      "baseVersion": "2026.12.9.75"
+    },
+    {
+      "fileName": "delta-2026.12.9.74-2026.12.9.77.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.77/delta-2026.12.9.74-2026.12.9.77.json",
+      "sha256": "4562d1bda1822ccfd318f7363b8bac330adc1815255d24b07597fc536a593df6",
       "baseVersion": "2026.12.9.74"
     },
     {
-      "fileName": "delta-2026.12.9.73-2026.12.9.76.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.76/delta-2026.12.9.73-2026.12.9.76.json",
-      "sha256": "0eaf580981b6352a98f30a077604feed0bd0b9158ff270a3f67d042bb7ea3aa0",
+      "fileName": "delta-2026.12.9.73-2026.12.9.77.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.77/delta-2026.12.9.73-2026.12.9.77.json",
+      "sha256": "bade91ee792b3f18d651808a28d6e0a6ebb30737d5e5839e37c619c807f6d341",
       "baseVersion": "2026.12.9.73"
-    },
-    {
-      "fileName": "delta-2026.12.9.72-2026.12.9.76.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.76/delta-2026.12.9.72-2026.12.9.76.json",
-      "sha256": "1eacd98a23b4b6e1d08d8a17ea5ac101c077bb8144d59766c0a75ab5b5a5adeb",
-      "baseVersion": "2026.12.9.72"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.75",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.76/delta-2026.12.9.75-2026.12.9.76.json",
-    "fileName": "delta-2026.12.9.75-2026.12.9.76.json",
-    "sha256": "81d3d9773e37ab6fa55cb5ffbb9e486854f747d73609c4fa7dd651a97dd2feac"
+    "baseVersion": "2026.12.9.76",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.77/delta-2026.12.9.76-2026.12.9.77.json",
+    "fileName": "delta-2026.12.9.76-2026.12.9.77.json",
+    "sha256": "df3b0494559ffdc20c0ff72ab8ce818c19573384874327ce98eddc8a4050099c"
   }
 }
