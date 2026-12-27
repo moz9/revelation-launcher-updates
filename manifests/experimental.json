@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.74",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.74/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.75",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.75/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "3a211dc04dcb531c2dba8d6d1ecbe4fcaaafbb49072f196fba0ad90532ac245f",
-  "sizeBytes": 146722304,
-  "publishedAtUtc": "2026-12-27T07:38:42Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.74/experimental-history.json",
-  "notes": "Старт → «Запустить за»: теперь сначала выбирается аккаунт VK Play, потом сервер, потом персонаж. Лаунчер сам запоминает всех персонажей аккаунта, с классом и уровнем: достаточно один раз войти в игру любым из них при открытом лаунчере. Если сервер один, он выбран сразу. Серверы, на которых у аккаунта есть персонажи, тоже видны. Если имена на другом сервере ещё неизвестны, показано их число: запустите этот сервер один раз, и лаунчер их запомнит. Перед запуском лаунчер сам выбирает нужный сервер в настройках игры. Если открылся не тот сервер, автоматический вход за выбранного персонажа не выполняется. Удалённые персонажи пропадают из списка. Фракционки: если автопуть кружит на одном месте и не доходит до цели, лаунчер замечает это за 45 секунд, возвращает персонажа к выдающему и повторяет шаг. Раньше он ждал пять минут.",
+  "sha256": "5657a526dc51ab09dd74e59c41e7588091791c212b19e82a390868a4b408915d",
+  "sizeBytes": 146745344,
+  "publishedAtUtc": "2026-12-27T10:31:03Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.75/experimental-history.json",
+  "notes": "Святилище: если для задания с материалами не хватает древесины или камня, лаунчер сам собирает нужное через мастерскую и сразу продолжает. Монеты не тратятся. Раньше он ждал, пока предмет положат в сумку. Общий сценарий: если персонаж погиб, лаунчер сам возрождает его у ближайшего портала, призывает прежнего духа и повторяет шаг. Раньше персонаж мог пролежать больше двадцати минут. Если на одном и том же шаге персонаж гибнет третий раз, шаг остаётся невыполненным, а остальные активности идут дальше. Во время Зова и на паузе лаунчер не вмешивается. Фракционки, кораллы Фалмари: если игра не засчитала полив, а подсказка «Святая вода» осталась, лаунчер поливает ещё раз, до трёх раз. Если и это не помогло, он выполняет остальные заказы и в конце возвращается к кораллу. Весь сценарий из-за полива больше не останавливается. Ныряние: если игра считает зажатой правую кнопку мыши, хотя на самом деле она отпущена, лаунчер сам её отпускает и ныряет.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.73",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.74/delta-2026.12.9.73-2026.12.9.74.json",
-      "fileName": "delta-2026.12.9.73-2026.12.9.74.json",
-      "sha256": "4d068b61b6328778306b7e09a57b3bf5cb04e97b02c328feeb358a58eeb2ecf7"
+      "baseVersion": "2026.12.9.74",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.75/delta-2026.12.9.74-2026.12.9.75.json",
+      "fileName": "delta-2026.12.9.74-2026.12.9.75.json",
+      "sha256": "de5fff09c6d979d40d3bcebe0bf128a9de1506d86bde46de99086c0cb4a3187b"
     },
     {
-      "fileName": "delta-2026.12.9.72-2026.12.9.74.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.74/delta-2026.12.9.72-2026.12.9.74.json",
-      "sha256": "564b2e0b4d64e57ec351e6978f4f4959033922e5c6274c4905144677a3308ed8",
+      "fileName": "delta-2026.12.9.73-2026.12.9.75.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.75/delta-2026.12.9.73-2026.12.9.75.json",
+      "sha256": "24acad3235b71f54afbf1548d83d0bf094e81679a064bb8bc82e8ce7c5149482",
+      "baseVersion": "2026.12.9.73"
+    },
+    {
+      "fileName": "delta-2026.12.9.72-2026.12.9.75.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.75/delta-2026.12.9.72-2026.12.9.75.json",
+      "sha256": "d9ad6c7361dc8c25e37e000c067a3083d14282c69743c7c188d32884797a8186",
       "baseVersion": "2026.12.9.72"
     },
     {
-      "fileName": "delta-2026.12.9.71-2026.12.9.74.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.74/delta-2026.12.9.71-2026.12.9.74.json",
-      "sha256": "62fa943dc1b5e2eb8de53e2ffd89aa9d0bbb625b11d6ef703d9a4bbfe60979af",
+      "fileName": "delta-2026.12.9.71-2026.12.9.75.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.75/delta-2026.12.9.71-2026.12.9.75.json",
+      "sha256": "ca0966ba7c6dcd84286ebcc984102a0ca61f1ba6486a648ad841f83d514ebf44",
       "baseVersion": "2026.12.9.71"
-    },
-    {
-      "fileName": "delta-2026.12.9.70-2026.12.9.74.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.74/delta-2026.12.9.70-2026.12.9.74.json",
-      "sha256": "19898f9f4b205756a2c640ec637278899f70a9dd724a8c60f5f37af1adb19c6b",
-      "baseVersion": "2026.12.9.70"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.73",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.74/delta-2026.12.9.73-2026.12.9.74.json",
-    "fileName": "delta-2026.12.9.73-2026.12.9.74.json",
-    "sha256": "4d068b61b6328778306b7e09a57b3bf5cb04e97b02c328feeb358a58eeb2ecf7"
+    "baseVersion": "2026.12.9.74",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.75/delta-2026.12.9.74-2026.12.9.75.json",
+    "fileName": "delta-2026.12.9.74-2026.12.9.75.json",
+    "sha256": "de5fff09c6d979d40d3bcebe0bf128a9de1506d86bde46de99086c0cb4a3187b"
   }
 }
