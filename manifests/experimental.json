@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.79",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.79/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.80",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.80/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "72dca3560b726ae6d2d80e289f55aaeb1180a5387687ba9fdc186ac1d93ea34d",
-  "sizeBytes": 147186176,
-  "publishedAtUtc": "2026-12-28T15:18:00Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.79/experimental-history.json",
-  "notes": "841 · Лаунчер снова работает после обновления игры: принимает её новые данные (сборка 788). Настройка «Отключать вступительный ролик» убрана: она меняла файл res/packages.xml, и VK Play из-за этого заново проверял все файлы игры при каждом запуске и не давал войти. Перед запуском лаунчер сам возвращает этот файл в исходный вид, если его изменила прошлая версия, и больше его не трогает. Пока VK Play проверяет файлы, лаунчер ждёт и не перезапускает его; если VK Play просит подтвердить исправление файлов, лаунчер пишет об этом. Поход к кораблю за лидером пачки на Зове не сбивается из-за одного непрочитанного кадра. После остановки Святилища лаунчер ещё раз проверяет, где стоит персонаж, и только потом выходит. Если фракционные заказы не начались, в строке состояния больше не остаётся «Проверяю». Вживую на новой сборке игры проверены вход в мир, координаты, автопуть и бой; ежедневные задания, фракции, торговля и перезаход через лаунчер ещё нет.",
+  "sha256": "1cc726eb9cd16674dc9a7de58b4b1d798a0862bcb3e93e77c78ba0c0187dd856",
+  "sizeBytes": 147136000,
+  "publishedAtUtc": "2026-12-28T18:19:26Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.80/experimental-history.json",
+  "notes": "842 · Перезаход в игру сам справляется с зависшим VK Play: если тот принял «Играть», но игру не запускает, лаунчер один раз перезапускает его и пробует снова, как и при обычном запуске. Если VK Play проверяет файлы игры, перезаход ждёт окончания. Когда VK Play не получает список серверов, лаунчер так и пишет. После закрытия VK Play больше не остаются его лишние процессы, из-за которых лаунчер мог напрасно попросить пароль. Торговки: если персонаж пошёл дальше по автоквесту игры после отменённого маршрута, лаунчер продолжает поручение, а «Стоп» останавливает и такой путь; раньше сценарий вставал на «Остановка торговок не подтверждена». Зов: принятый Зов сразу останавливает персонажа, а не ждёт, пока он дойдёт. Бой с монстрами гильдии и торговок не прерывается, когда здоровье падает ниже половины: раньше персонаж просто стоял под ударами. Новый бой при здоровье ниже половины по-прежнему не начинается. В сообщениях о неудачном запуске теперь указана настоящая причина. Вживую проверен обычный запуск с перезапуском VK Play на 841; правки 842 проверены тестами, в игре ещё нет.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.78",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.79/delta-2026.12.9.78-2026.12.9.79.json",
-      "fileName": "delta-2026.12.9.78-2026.12.9.79.json",
-      "sha256": "46032a3a8fb01ea3991e10d0024d4220bc468331f2c784c4d404d7641885132c"
+      "baseVersion": "2026.12.9.79",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.80/delta-2026.12.9.79-2026.12.9.80.json",
+      "fileName": "delta-2026.12.9.79-2026.12.9.80.json",
+      "sha256": "01649cf5273dfa2995bdc18e68a6f24368e4956b11bde0258b155c830366b45d"
     },
     {
-      "fileName": "delta-2026.12.9.77-2026.12.9.79.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.79/delta-2026.12.9.77-2026.12.9.79.json",
-      "sha256": "643b6136d1d1f576ab59e8dc9400b2701b9e1cfc15b51965dffad168f7fb6366",
+      "fileName": "delta-2026.12.9.78-2026.12.9.80.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.80/delta-2026.12.9.78-2026.12.9.80.json",
+      "sha256": "6d82d4962260c077510ae4844ab94a84387cc3c768f076833d477003faad9239",
+      "baseVersion": "2026.12.9.78"
+    },
+    {
+      "fileName": "delta-2026.12.9.77-2026.12.9.80.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.80/delta-2026.12.9.77-2026.12.9.80.json",
+      "sha256": "8c494b613d3fa1a58eb382f572e9ae494909ab86e09625694f7f4a2783c0b950",
       "baseVersion": "2026.12.9.77"
     },
     {
-      "fileName": "delta-2026.12.9.76-2026.12.9.79.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.79/delta-2026.12.9.76-2026.12.9.79.json",
-      "sha256": "6832e9f4b5ed1141c7ae40c47d929e8c2fb95b44e59a79966d96d7033297558f",
+      "fileName": "delta-2026.12.9.76-2026.12.9.80.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.80/delta-2026.12.9.76-2026.12.9.80.json",
+      "sha256": "14de7d5dba4458bc476ba0a35f76efa6df2859a7e4b90fb074396a25e15589d4",
       "baseVersion": "2026.12.9.76"
-    },
-    {
-      "fileName": "delta-2026.12.9.75-2026.12.9.79.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.79/delta-2026.12.9.75-2026.12.9.79.json",
-      "sha256": "c4edfc474c2f5099f564c054257cc1f833a5284ddb7ae1b117f8a1ba9472897c",
-      "baseVersion": "2026.12.9.75"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.78",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.79/delta-2026.12.9.78-2026.12.9.79.json",
-    "fileName": "delta-2026.12.9.78-2026.12.9.79.json",
-    "sha256": "46032a3a8fb01ea3991e10d0024d4220bc468331f2c784c4d404d7641885132c"
+    "baseVersion": "2026.12.9.79",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.80/delta-2026.12.9.79-2026.12.9.80.json",
+    "fileName": "delta-2026.12.9.79-2026.12.9.80.json",
+    "sha256": "01649cf5273dfa2995bdc18e68a6f24368e4956b11bde0258b155c830366b45d"
   }
 }
