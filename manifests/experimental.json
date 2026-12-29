@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.84",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.84/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.85",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.85/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "d9f3695e05cdecf359897a679ccd8fc66e10f694721db53553ea33307f7a6b9e",
-  "sizeBytes": 147201536,
-  "publishedAtUtc": "2026-12-29T06:41:27Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.84/experimental-history.json",
-  "notes": "846 · Ремесло работает и в свёрнутой игре: раньше окно изготовления открывалось, но рецепт в нём не выбирался, и торговки или мастерская писали «окно изготовления не готово». Теперь лаунчер сам выбирает нужный рецепт и делает предмет. Торговки: аукцион используется и без сохранённого в лаунчере пароля сумки, если игра его сейчас не спрашивает; если спросит, лаунчер напишет об этом и возьмёт следующий источник. Со склада предметы снова берутся: после обновления игры лаунчер не узнавал её функцию, и торговки вставали на «перенос или выбор страницы отклонён». Покупки в лавках и на аукционе идут быстрее, лишние ожидания между шагами убраны. Если игра не приняла маршрут к месту добычи, торговки больше не встают, а пробуют следующий источник: ремесло, лавку или аукцион. Если нужного предмета нет ни у торговцев, ни на аукционе, торговки теперь пробуют изготовить его и с шансом неудачи: недостающие части докупают на аукционе в пределах лимита или делают сами, после неудачи пробуют снова, не больше шести неудач на поручение. Если рецепт персонажу ещё не по силам, лаунчер пишет, какой уровень ремесла нужен.",
+  "sha256": "09a21459897bcbc32afd047a333f747938842ab550653aedcd58dc364b0e7515",
+  "sizeBytes": 147233792,
+  "publishedAtUtc": "2026-12-29T09:51:20Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.85/experimental-history.json",
+  "notes": "847 · Прокачка ремёсел приведена в рабочее состояние и проверена в игре. Раньше она сразу отказывалась или упиралась в рецепты, для которых нет материалов. Теперь лаунчер сначала берёт простые рецепты, для которых материалы уже есть, коротко пробует рецепты разного уровня, замеряет опыт и дальше делает самые выгодные. Подходят и рецепты с шансом неудачи: неудачная попытка тратит материалы и очки, но дело не останавливает. Рецепты на 10 и более уровней ниже ремесла опыта не дают и не берутся. Запас ОР и ОВ сохраняется и при сборе материалов. Если один рецепт не получился, лаунчер берёт следующий. Для закупки у торговцев в «Прокачке» есть отдельный предел монет на запуск, по умолчанию 0: сама она ничего не покупает. Мастерская покупает у торговца и в полёте: раньше игра привозила персонажа к лавке по воздуху, а лаунчер отказывался («offer_scope»). Если рецепт персонажу не по силам, мастерская пишет, какой уровень ремесла нужен. Если на сервере профилактика, при запуске игры лаунчер прямо об этом говорит.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.83",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.84/delta-2026.12.9.83-2026.12.9.84.json",
-      "fileName": "delta-2026.12.9.83-2026.12.9.84.json",
-      "sha256": "2d3a25e7cefe656fea24c28c5f0a15490b2dad74af886a71910e49d933206995"
+      "baseVersion": "2026.12.9.84",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.85/delta-2026.12.9.84-2026.12.9.85.json",
+      "fileName": "delta-2026.12.9.84-2026.12.9.85.json",
+      "sha256": "e2bd493aecca90b5dc977a7aff54d122e23a752c635702fea8976866f02a21fe"
     },
     {
-      "fileName": "delta-2026.12.9.82-2026.12.9.84.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.84/delta-2026.12.9.82-2026.12.9.84.json",
-      "sha256": "2351b07b5192b9c34aeffb2e9322d56484c674e2cae2c3dec66d9faaf09858ce",
+      "fileName": "delta-2026.12.9.83-2026.12.9.85.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.85/delta-2026.12.9.83-2026.12.9.85.json",
+      "sha256": "81956ff4d12ab4b349815548cb66e95de372eb54b8e159574fb3da131524a41f",
+      "baseVersion": "2026.12.9.83"
+    },
+    {
+      "fileName": "delta-2026.12.9.82-2026.12.9.85.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.85/delta-2026.12.9.82-2026.12.9.85.json",
+      "sha256": "645ac1ef440dbbc505d530a1e6030fdd1b43cea1f01e7b2edbc5ea19e607e2fe",
       "baseVersion": "2026.12.9.82"
     },
     {
-      "fileName": "delta-2026.12.9.81-2026.12.9.84.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.84/delta-2026.12.9.81-2026.12.9.84.json",
-      "sha256": "89f5633e76f9ec386a51696014c0d7359326a9d1ebb5009d990b32f7f4717d11",
+      "fileName": "delta-2026.12.9.81-2026.12.9.85.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.85/delta-2026.12.9.81-2026.12.9.85.json",
+      "sha256": "29c37bd238ece9bcf6bec02d6927330e2f44bec2d0aab244dd49f86686c2634f",
       "baseVersion": "2026.12.9.81"
-    },
-    {
-      "fileName": "delta-2026.12.9.80-2026.12.9.84.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.84/delta-2026.12.9.80-2026.12.9.84.json",
-      "sha256": "db0b2f6f233cd90ff65231b8f1260e918da5bcc8be3baa36fad51af0aad2cb07",
-      "baseVersion": "2026.12.9.80"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.83",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.84/delta-2026.12.9.83-2026.12.9.84.json",
-    "fileName": "delta-2026.12.9.83-2026.12.9.84.json",
-    "sha256": "2d3a25e7cefe656fea24c28c5f0a15490b2dad74af886a71910e49d933206995"
+    "baseVersion": "2026.12.9.84",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.85/delta-2026.12.9.84-2026.12.9.85.json",
+    "fileName": "delta-2026.12.9.84-2026.12.9.85.json",
+    "sha256": "e2bd493aecca90b5dc977a7aff54d122e23a752c635702fea8976866f02a21fe"
   }
 }
