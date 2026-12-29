@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.81",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.81/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.82",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.82/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "75545aa49451b3e6890818183d222af93c41bd0180046973d4768682d74d7bbf",
-  "sizeBytes": 147155456,
-  "publishedAtUtc": "2026-12-29T01:54:40Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.81/experimental-history.json",
-  "notes": "843 · Если Зов прерывает шаг сценария, лаунчер возвращается к этому шагу сразу после Зова, а не в конце списка. Так теперь работают «Святилище», «Чёрный рынок», «Торговки», «Башня духов» и «Исследование духов»: раньше «Святилище» могло остаться с четырьмя сданными заданиями из пяти. «Торговки» больше не мешают передать управление Зову. «Оплот» не останавливается с сообщением «Игра не подтвердила завершение разговора», когда у игры включён свой автоквест: лаунчер один раз выключает его и продолжает цепочку. Сданное задание засчитывается и тогда, когда окно закрылось из-за Зова, и на последнем задании вчерашней цепочки. «Исследование духов»: после отправки сразу видно настоящее число попыток и время возвращения, а не «результат не подтверждён». Если назначенное время повтора прошло, а очередь до шага ещё не дошла, лаунчер пишет «ждёт очереди».",
+  "sha256": "9661e46c971baf4f64996750e7ce069dde0bd538dcef442f64c0583faec8aaca",
+  "sizeBytes": 147197952,
+  "publishedAtUtc": "2026-12-29T03:55:16Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.82/experimental-history.json",
+  "notes": "844 · «Торговки»: исправлено открытие окна ремесла для крафта. Раньше лаунчер мог с первого отказа отложить крафт с надписью «открытие видимого окна отклонено», а прерванное открытие оставляло окно, из-за которого не начинался и следующий крафт. Теперь отказ повторяется до 20 секунд, прерванное открытие начинается заново, а своё окно лаунчер всегда закрывает за собой. Если окно ремесла осталось открытым и в нём ничего не изготавливается, лаунчер подождёт 20 секунд и закроет его сам. Рецепт находится и тогда, когда у персонажа изучены не все ремёсла. Если окно всё же не открылось, в надписи и отчёте указана причина. Окно аукциона перед крафтом лаунчер тоже просит закрыться несколько раз, а не один. «Исследование духов»: если игра по дороге к Лии сама обрывает путь, а персонаж уже далеко улетел, лаунчер ведёт его дальше с нового места, а не заканчивает шаг. «Торговки», бой с монстром из поручения: лаунчер подходит к нему столько раз, сколько нужно, в том числе во время боя, и бьёт с дальности умений класса, а не только с 10 метров. Раньше он подходил один раз и мог стоять рядом, не нападая.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.80",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.81/delta-2026.12.9.80-2026.12.9.81.json",
-      "fileName": "delta-2026.12.9.80-2026.12.9.81.json",
-      "sha256": "0638b5979eb24735ef9d4b0fdd87da677f232ad50d7493131adab020899e5a07"
+      "baseVersion": "2026.12.9.81",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.82/delta-2026.12.9.81-2026.12.9.82.json",
+      "fileName": "delta-2026.12.9.81-2026.12.9.82.json",
+      "sha256": "b55daa3689d681431c74f0138eba76df669163ec5f7926642238b2e3f2971cd2"
     },
     {
-      "fileName": "delta-2026.12.9.79-2026.12.9.81.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.81/delta-2026.12.9.79-2026.12.9.81.json",
-      "sha256": "2198ed0274338208ef2483d2a7a098fd2bd8e7a665d79f8dcb44c8759e16b54a",
+      "fileName": "delta-2026.12.9.80-2026.12.9.82.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.82/delta-2026.12.9.80-2026.12.9.82.json",
+      "sha256": "7f4f43ff404e7ffb519d6d5244e8cf47f7a027287ef30b09df0a96caa3526ac2",
+      "baseVersion": "2026.12.9.80"
+    },
+    {
+      "fileName": "delta-2026.12.9.79-2026.12.9.82.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.82/delta-2026.12.9.79-2026.12.9.82.json",
+      "sha256": "2c9326e067ac5dfb0f884b670709fe45df31cfc0bdb1e4429a73fc99c93ba502",
       "baseVersion": "2026.12.9.79"
     },
     {
-      "fileName": "delta-2026.12.9.78-2026.12.9.81.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.81/delta-2026.12.9.78-2026.12.9.81.json",
-      "sha256": "0784c3cc9295a197c431782fc0f4a360c9749fc474d0a4550b5d6b82505da532",
+      "fileName": "delta-2026.12.9.78-2026.12.9.82.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.82/delta-2026.12.9.78-2026.12.9.82.json",
+      "sha256": "6bb7b5b490516d724805b44b21d2a6264a03b54c97e99c2cf450cd62815d6454",
       "baseVersion": "2026.12.9.78"
-    },
-    {
-      "fileName": "delta-2026.12.9.77-2026.12.9.81.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.81/delta-2026.12.9.77-2026.12.9.81.json",
-      "sha256": "cdc3e0d27b2d14b6cd90f4c8da4dfc565b389618fdaee7aef4135457aa340989",
-      "baseVersion": "2026.12.9.77"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.80",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.81/delta-2026.12.9.80-2026.12.9.81.json",
-    "fileName": "delta-2026.12.9.80-2026.12.9.81.json",
-    "sha256": "0638b5979eb24735ef9d4b0fdd87da677f232ad50d7493131adab020899e5a07"
+    "baseVersion": "2026.12.9.81",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.82/delta-2026.12.9.81-2026.12.9.82.json",
+    "fileName": "delta-2026.12.9.81-2026.12.9.82.json",
+    "sha256": "b55daa3689d681431c74f0138eba76df669163ec5f7926642238b2e3f2971cd2"
   }
 }
