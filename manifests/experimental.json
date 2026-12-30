@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.91",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.91/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.92",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.92/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "46176d7705d325b395d825759373dcdb1452254d3e066897116d6759a7642c5b",
-  "sizeBytes": 147936768,
-  "publishedAtUtc": "2026-12-30T11:22:42Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.91/experimental-history.json",
-  "notes": "853 · Обновление игры лаунчер теперь ставит сам: просит VK Play скачать новую сборку, ждёт окончания и сразу запускает игру. Если VK Play попросит войти или подтвердить исправление файлов, лаунчер так и напишет. «Стоп» во время установки не закрывает VK Play. Общий сценарий можно запускать прямо из бани: первый шаг, которому нужно в мир, сам выводит персонажа, а баня, календарь, премиум и «Демоны» делаются на месте. Отказ игры сменить комплект больше не останавливает сценарий. «Ценный товар» у бакалейщика можно купить сразу несколько штук: рядом с галочкой в «Торговках» появилось количество от 1 до 10, обычно 1, отдельно для каждого персонажа. Лишние штуки остаются в сумке. Галочка по-прежнему выключена, пока её не включить. Жнец сам выходит из светлой стойки перед боем на «Острове», в гильдейских заданиях, торговках и при защите сбора: раньше он лечил себя вместо ударов. На «Острове» персонаж доходит до дальних призраков на всех трёх местах, а одна неподтверждённая команда или медленный список заданий у интенданта больше не останавливают шаг. «Башня»: если на этаже другое число мест, чем в сохранённом отряде, лаунчер подбирает отряд сам. Вкладка «Башня» и последние строки «Острова», «Бани» и «Зова» больше не показывают данные другого персонажа. «Фракционки» продолжают путь после потери связи с сервером.",
+  "sha256": "458f048a3bb54609b0a0bb3284d031d22ecec8fe43bb1ecce5cacbbfb8914fd6",
+  "sizeBytes": 147933184,
+  "publishedAtUtc": "2026-12-30T13:42:15Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.92/experimental-history.json",
+  "notes": "854 · Автоподбор «Башни духов» больше не ставит танка на место урона. Раньше урон, которым танк отвечает боссу на первом месте, лаунчер принимал за его силу и мог поставить его вторым вместо бойца. Теперь такие удары не считаются силой атаки. Старые победы тоже учитываются: по времени боя лаунчер понимает, кто на самом деле наносил урон, и оставляет этого духа на месте бойца. Если бой прервать кнопкой «Другой состав», подбор сделает вывод о слабом бойце и предложит другого, а не того же самого с новым помощником. Прогноз боя вверху вкладки «Башня» теперь виден целиком. В отчёт об ошибке попадают числа, по которым был выбран состав.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.90",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.91/delta-2026.12.9.90-2026.12.9.91.json",
-      "fileName": "delta-2026.12.9.90-2026.12.9.91.json",
-      "sha256": "2f65601b03c53c2628ffb070765d4eb25e441c8aebf885421b2b29a58bfafd34"
+      "baseVersion": "2026.12.9.91",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.92/delta-2026.12.9.91-2026.12.9.92.json",
+      "fileName": "delta-2026.12.9.91-2026.12.9.92.json",
+      "sha256": "b0f85d3bec87edac2bc68734695378ec0019e2e58f6f8e3dc694cecc999cb44f"
     },
     {
-      "fileName": "delta-2026.12.9.89-2026.12.9.91.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.91/delta-2026.12.9.89-2026.12.9.91.json",
-      "sha256": "8e50c43cc6844f1947054b98a29d27615d6b910116f80dd9a3a42384e4d0aa18",
+      "fileName": "delta-2026.12.9.90-2026.12.9.92.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.92/delta-2026.12.9.90-2026.12.9.92.json",
+      "sha256": "398fd495b023bfadb4406385e92b1d0aa1ea9a39908b67e9f80c6edf717a9450",
+      "baseVersion": "2026.12.9.90"
+    },
+    {
+      "fileName": "delta-2026.12.9.89-2026.12.9.92.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.92/delta-2026.12.9.89-2026.12.9.92.json",
+      "sha256": "b7de20ed1b2178305ddd143227aff7ca889e3e23d1ec422bd708e496ad5685c0",
       "baseVersion": "2026.12.9.89"
     },
     {
-      "fileName": "delta-2026.12.9.88-2026.12.9.91.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.91/delta-2026.12.9.88-2026.12.9.91.json",
-      "sha256": "66887439ff5ab4c9a382e5eae826713f0824e9baf6ce30cc0e7274854f39de3a",
+      "fileName": "delta-2026.12.9.88-2026.12.9.92.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.92/delta-2026.12.9.88-2026.12.9.92.json",
+      "sha256": "f3b74098cc668a663404b0aa0185b6f9bdc6fbc294e33fb4b22ae36b2d11c4aa",
       "baseVersion": "2026.12.9.88"
-    },
-    {
-      "fileName": "delta-2026.12.9.87-2026.12.9.91.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.91/delta-2026.12.9.87-2026.12.9.91.json",
-      "sha256": "d4e9782240e8820ae44b2d5535d4ed9cc6c4dc744c90fd580e23beab6beee38a",
-      "baseVersion": "2026.12.9.87"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.90",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.91/delta-2026.12.9.90-2026.12.9.91.json",
-    "fileName": "delta-2026.12.9.90-2026.12.9.91.json",
-    "sha256": "2f65601b03c53c2628ffb070765d4eb25e441c8aebf885421b2b29a58bfafd34"
+    "baseVersion": "2026.12.9.91",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.92/delta-2026.12.9.91-2026.12.9.92.json",
+    "fileName": "delta-2026.12.9.91-2026.12.9.92.json",
+    "sha256": "b0f85d3bec87edac2bc68734695378ec0019e2e58f6f8e3dc694cecc999cb44f"
   }
 }
