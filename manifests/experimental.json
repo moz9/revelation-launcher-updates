@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.86",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.86/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.87",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.87/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "828daee91310d86836a22f8cd96046f6fd76c574011ecba324ef8a612b81a5af",
-  "sizeBytes": 147202048,
-  "publishedAtUtc": "2026-12-29T12:31:08Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.86/experimental-history.json",
-  "notes": "848 · Торговки снова сдаются до конца. На трёх последних шагах из 120 игра после обновления может дать поручения с новыми номерами (63800–63802) вместо прежних. Получатель тот же, Онгар, он стоит на уступе выше метки, и подход прямо к нему лаунчер делал только для старых номеров: персонаж вставал рядом, и на 117 из 120 появлялось «подход к назначенному получателю не подтверждён». Теперь обе тройки сдаются одинаково. Последнее поручение с новым номером засчитывается как конец цепочки: раньше лаунчер его не узнавал и сразу шёл брать следующую цепочку. Крафт больше не останавливается с «Окно ремесла не подтвердило выбранный рецепт за 20 секунд», если игра открыта, но находится не на переднем плане: рецепт выбирается так же, как в свёрнутой игре.",
+  "sha256": "ab8073ea9630b685762419b1d3596b238ca7c564d51d3d2128eedf5ea07ccea1",
+  "sizeBytes": 147227648,
+  "publishedAtUtc": "2026-12-30T03:38:26Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.87/experimental-history.json",
+  "notes": "849 · В настройках торговок у «Бакалейщика» появился переключатель «„Ценный товар“ покупать сразу, за 10 000 монет». Он запоминается отдельно для каждого персонажа и по умолчанию выключен. С ним лаунчер сразу покупает товар, а не идёт на элитного монстра и не ждёт два часа. Нужны включённый источник «Бакалейщик» и лимит от 10 000; если монет не хватает, лаунчер идёт бить монстра, как раньше. Если рядом стоят два одинаковых монстра поручения, бой больше не срывается: персонаж бьёт выбранного до конца. «Зов» не пытается снять крылья, пока персонаж следует за группой, и не пишет из-за этого лишнюю ошибку. «Демоны»: если страница личного кабинета сменилась во время проверки, лаунчер проверяет ещё раз, но только когда точно видно, что заявка не отправлялась. «Чёрный рынок»: в сообщении о неудачном маршруте теперь видно, сколько осталось до цели и что делал персонаж.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.85",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.86/delta-2026.12.9.85-2026.12.9.86.json",
-      "fileName": "delta-2026.12.9.85-2026.12.9.86.json",
-      "sha256": "0d62b40ef7abb60682eb0751efe8a65ed1a3cbb0503fb3d02975603f3a6ff971"
+      "baseVersion": "2026.12.9.86",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.87/delta-2026.12.9.86-2026.12.9.87.json",
+      "fileName": "delta-2026.12.9.86-2026.12.9.87.json",
+      "sha256": "da9f69160aa6db1e8a44f92e28970dca39fe1605bf167c30bb635257a37c368a"
     },
     {
-      "fileName": "delta-2026.12.9.84-2026.12.9.86.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.86/delta-2026.12.9.84-2026.12.9.86.json",
-      "sha256": "4d8cd068eebd08bc312e1b227d06fc4c1d020a4f1b32b8299b84896cc9dd1911",
+      "fileName": "delta-2026.12.9.85-2026.12.9.87.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.87/delta-2026.12.9.85-2026.12.9.87.json",
+      "sha256": "cd832cdfcb1ff8b3497a2f81d7b95353868f59a08b7ac0bb0b224a18d9a07428",
+      "baseVersion": "2026.12.9.85"
+    },
+    {
+      "fileName": "delta-2026.12.9.84-2026.12.9.87.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.87/delta-2026.12.9.84-2026.12.9.87.json",
+      "sha256": "aa384fe1b61ca2b58bdf49fb42422738102fa7152bb0ed9fb96b4241aabaf481",
       "baseVersion": "2026.12.9.84"
     },
     {
-      "fileName": "delta-2026.12.9.83-2026.12.9.86.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.86/delta-2026.12.9.83-2026.12.9.86.json",
-      "sha256": "b87bc3d45c310dc5d284d5f2f85e2587518a0cfd3ae7be837b4082751a42128f",
+      "fileName": "delta-2026.12.9.83-2026.12.9.87.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.87/delta-2026.12.9.83-2026.12.9.87.json",
+      "sha256": "cb1794c9f006440bed4761bbfbda6e8e96663a1a3b84159babfe99c8b82378c3",
       "baseVersion": "2026.12.9.83"
-    },
-    {
-      "fileName": "delta-2026.12.9.82-2026.12.9.86.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.86/delta-2026.12.9.82-2026.12.9.86.json",
-      "sha256": "ebc43b2020fef9024847332f95864e7c6e83db37e28b96487ce5131b682defe0",
-      "baseVersion": "2026.12.9.82"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.85",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.86/delta-2026.12.9.85-2026.12.9.86.json",
-    "fileName": "delta-2026.12.9.85-2026.12.9.86.json",
-    "sha256": "0d62b40ef7abb60682eb0751efe8a65ed1a3cbb0503fb3d02975603f3a6ff971"
+    "baseVersion": "2026.12.9.86",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.87/delta-2026.12.9.86-2026.12.9.87.json",
+    "fileName": "delta-2026.12.9.86-2026.12.9.87.json",
+    "sha256": "da9f69160aa6db1e8a44f92e28970dca39fe1605bf167c30bb635257a37c368a"
   }
 }
