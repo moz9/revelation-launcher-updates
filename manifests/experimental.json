@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.89",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.89/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.90",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.90/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "7dce076d59d1e938e3e9d9d4620d0dd1af00b27c241238e70dfc791049b12dac",
-  "sizeBytes": 147519488,
-  "publishedAtUtc": "2026-12-30T08:47:53Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.89/experimental-history.json",
-  "notes": "851 · Лаунчер работает с игрой после профилактики 30 декабря (сборка 789). Старые версии после неё не запускали игру и писали «Изменились игровые данные… Потребуется обновление лаунчера». Функции игры, которыми пользуется лаунчер, в этой сборке не менялись; рецепты, товары торговцев и материалы для ремесла сверены заново и остались прежними. Вход в игру проверен.",
+  "sha256": "120367d5d722455cc72153783d85f6dd90e02ff557d2cdb193e2f37dd124e9ed",
+  "sizeBytes": 147912192,
+  "publishedAtUtc": "2026-12-30T09:38:18Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.90/experimental-history.json",
+  "notes": "852 · Мелкие обновления игры больше не останавливают лаунчер. Если в игре изменились тексты, подсказки или окна, которыми лаунчер не пользуется, он запустит её сам, без новой версии. Если изменилось то, на что он опирается, он по-прежнему не запустит игру и попросит обновить лаунчер. Уведомление больше не сдвигает страницу вниз: оно появляется облаком в верхней части, а всё остальное остаётся там же. Облако почти одинаковое на всех страницах, и в нём помещается до трёх строк текста. Закрыть его можно крестиком, полный текст открывается кнопкой со стрелками. «Остров отчаяния»: персонаж больше не едет через весь остров к одному и тому же месту. Он охотится на ближнем к высадке месте, там же берёт ящик и сдаёт задания ближнему интенданту. Если на месте пусто, нет ящиков или рядом кентавр, он переезжает на следующее.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.88",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.89/delta-2026.12.9.88-2026.12.9.89.json",
-      "fileName": "delta-2026.12.9.88-2026.12.9.89.json",
-      "sha256": "d7fe6e2651ceadc45633e492c7d0b13cd3c19846fc2fc36cc1dcb3bbf1170280"
+      "baseVersion": "2026.12.9.89",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.90/delta-2026.12.9.89-2026.12.9.90.json",
+      "fileName": "delta-2026.12.9.89-2026.12.9.90.json",
+      "sha256": "346caf1a86f1056ced5532d223ce55ec65d712414883f02607d476b652cd9812"
     },
     {
-      "fileName": "delta-2026.12.9.87-2026.12.9.89.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.89/delta-2026.12.9.87-2026.12.9.89.json",
-      "sha256": "a72517cab16586d89a5053878a73980b4ca2f612965099ccc74e8b9940cdb449",
+      "fileName": "delta-2026.12.9.88-2026.12.9.90.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.90/delta-2026.12.9.88-2026.12.9.90.json",
+      "sha256": "11f379615b760fd934115b4d0abe6dddb421dc015476bf5d4864f3e57d8eff40",
+      "baseVersion": "2026.12.9.88"
+    },
+    {
+      "fileName": "delta-2026.12.9.87-2026.12.9.90.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.90/delta-2026.12.9.87-2026.12.9.90.json",
+      "sha256": "2986708738bed608814d9e1dc896a2775baa824323b6cd90b1f7c5f0eef806a4",
       "baseVersion": "2026.12.9.87"
     },
     {
-      "fileName": "delta-2026.12.9.86-2026.12.9.89.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.89/delta-2026.12.9.86-2026.12.9.89.json",
-      "sha256": "e7940f4665d2c3a71c24d74512564c8c607853f7bf6ae069b96022b328071c13",
+      "fileName": "delta-2026.12.9.86-2026.12.9.90.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.90/delta-2026.12.9.86-2026.12.9.90.json",
+      "sha256": "fff35611a4f32b1ecb47a031b0a3a1ad503116552b90ad77161d0f5bdc63c532",
       "baseVersion": "2026.12.9.86"
-    },
-    {
-      "fileName": "delta-2026.12.9.85-2026.12.9.89.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.89/delta-2026.12.9.85-2026.12.9.89.json",
-      "sha256": "7e8918ed936e7af3e3dc83283744484b20504db973b3ddd0e46d43f465d4b406",
-      "baseVersion": "2026.12.9.85"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.88",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.89/delta-2026.12.9.88-2026.12.9.89.json",
-    "fileName": "delta-2026.12.9.88-2026.12.9.89.json",
-    "sha256": "d7fe6e2651ceadc45633e492c7d0b13cd3c19846fc2fc36cc1dcb3bbf1170280"
+    "baseVersion": "2026.12.9.89",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.90/delta-2026.12.9.89-2026.12.9.90.json",
+    "fileName": "delta-2026.12.9.89-2026.12.9.90.json",
+    "sha256": "346caf1a86f1056ced5532d223ce55ec65d712414883f02607d476b652cd9812"
   }
 }
