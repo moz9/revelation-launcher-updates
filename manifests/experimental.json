@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.94",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.94/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.95",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.95/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "e8f051d514a1a9bfc11c3bd3040bf7cc7f8e8d461b740d6c04183aeda018df98",
-  "sizeBytes": 147954688,
-  "publishedAtUtc": "2026-12-31T12:02:26Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.94/experimental-history.json",
-  "notes": "856 · Кнопка «Старт» во вкладке «Башня» больше не гаснет, когда лаунчер может справиться сам. Если все награды за сегодня собраны, «Старт» проведёт один бой без награды: раньше в режиме сбора наград кнопка просто была серой. Если нужный этаж не открыт, лаунчер откроет его сам, поставит состав, сохранённый для сбора наград на этом этаже, а если его нет, подберёт духов. Если пустует хотя бы одно место для духа, лаунчер подберёт состав целиком. С экрана итогов «Старт» повторит этаж тем же составом, а перед этим заберёт награду, если она ещё ждёт и этаж не ниже выбранного для сундуков. Рядом с кнопкой теперь написано, что именно она сделает. Когда запуск действительно невозможен, там указана причина: например, идёт общий сценарий или «Зов». После остановки или ошибки лаунчер сам перечитывает башню, нажимать «Обновить» не нужно. Исправлена ошибка 855: в бою, начатом вручную, лаунчер не узнавал состав духов, поэтому сменить его было нельзя. Ещё в отчёты о «Святилище» и обмене рукописей теперь попадает код ошибки игрового модуля, чтобы причину остановки было видно.",
+  "sha256": "82749cb2bbd5bed5a79cde4d30f8afdf988e100ad3146604486137826ef0b8a0",
+  "sizeBytes": 147978752,
+  "publishedAtUtc": "2027-01-01T08:15:32Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.95/experimental-history.json",
+  "notes": "857 · «Зов духов». Если ведущий взял задание без вашего персонажа, персонаж возьмёт его у Гурена сам, а потом сам зайдёт на корабль к группе. Раньше он стоял у Гурена до конца «Зова». Лаунчер поймёт, что пора действовать, в двух случаях: группа уже на корабле, а задания у персонажа нет, или в чате группы просят его взять. Если ведущий ещё стоит рядом, лаунчер подождёт несколько секунд: обычно задание даётся сразу всей группе. Заход на корабль при неудаче повторяется, всего до трёх попыток. Чат группы теперь действительно читается: лаунчер понимает просьбы взять задание, зайти на корабль и стоять на месте, в том числе набранные в английской раскладке. «Стойте» действует не дольше двух минут, чтобы персонаж не остался у старта навсегда. Во вкладке «Зов» появился раздел «Чёрный список водящих». Впишите ник или добавьте последнего водящего одной кнопкой, и лаунчер не будет подавать ему заявку. Список общий для всех персонажей на этом компьютере. Если вы сами вступите в группу такого игрока, лаунчер всё равно поможет пройти «Зов». После приёма в группу персонаж отправляется к старту на несколько секунд раньше. Уже действующий сок мандрагоры больше не считается ошибкой.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.93",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.94/delta-2026.12.9.93-2026.12.9.94.json",
-      "fileName": "delta-2026.12.9.93-2026.12.9.94.json",
-      "sha256": "98d4825ced4664f31f27460c79e38ba46c3696d23cb55436c39ed8f6396c97c9"
+      "baseVersion": "2026.12.9.94",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.95/delta-2026.12.9.94-2026.12.9.95.json",
+      "fileName": "delta-2026.12.9.94-2026.12.9.95.json",
+      "sha256": "66c44a73dcd2d06ac4c8574c6cacc393aea929c4b911a9c8adcc91ee5cd2a7e3"
     },
     {
-      "fileName": "delta-2026.12.9.92-2026.12.9.94.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.94/delta-2026.12.9.92-2026.12.9.94.json",
-      "sha256": "354efa7cb89cd68b46847728f0b03276b0113a0e29fd546cdb5c851f97629e6c",
+      "fileName": "delta-2026.12.9.93-2026.12.9.95.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.95/delta-2026.12.9.93-2026.12.9.95.json",
+      "sha256": "c8872bac032c296bb457c7dead67733ffed873e4024a783a67fa30563ed571bd",
+      "baseVersion": "2026.12.9.93"
+    },
+    {
+      "fileName": "delta-2026.12.9.92-2026.12.9.95.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.95/delta-2026.12.9.92-2026.12.9.95.json",
+      "sha256": "d177f12b05145d9007b1ea6c63fb652879fd281a970559d6a262eea42a25c661",
       "baseVersion": "2026.12.9.92"
     },
     {
-      "fileName": "delta-2026.12.9.91-2026.12.9.94.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.94/delta-2026.12.9.91-2026.12.9.94.json",
-      "sha256": "d084225426ec0887316a1b879709f65b992746e9ab5c026ff2ba364d0141484f",
+      "fileName": "delta-2026.12.9.91-2026.12.9.95.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.95/delta-2026.12.9.91-2026.12.9.95.json",
+      "sha256": "0eb23992652bad1a9b7c3fba42f613e0cb1c1fd3ba525bb4ca510d7001084c07",
       "baseVersion": "2026.12.9.91"
-    },
-    {
-      "fileName": "delta-2026.12.9.90-2026.12.9.94.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.94/delta-2026.12.9.90-2026.12.9.94.json",
-      "sha256": "7f7e2486f87f4274739171f9a0acc3c2dc0afdb5c3ae91c41b1abda79581768d",
-      "baseVersion": "2026.12.9.90"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.93",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.94/delta-2026.12.9.93-2026.12.9.94.json",
-    "fileName": "delta-2026.12.9.93-2026.12.9.94.json",
-    "sha256": "98d4825ced4664f31f27460c79e38ba46c3696d23cb55436c39ed8f6396c97c9"
+    "baseVersion": "2026.12.9.94",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.95/delta-2026.12.9.94-2026.12.9.95.json",
+    "fileName": "delta-2026.12.9.94-2026.12.9.95.json",
+    "sha256": "66c44a73dcd2d06ac4c8574c6cacc393aea929c4b911a9c8adcc91ee5cd2a7e3"
   }
 }
