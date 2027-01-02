@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.96",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.96/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.97",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.97/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "9f30c257d723063976e4bd72e1a78365acb727f8828689ce7dc57cee047b8db0",
-  "sizeBytes": 148005376,
-  "publishedAtUtc": "2027-01-02T08:21:16Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.96/experimental-history.json",
-  "notes": "858 · Классовый оплот сам собирает материалы. Если задание просит луговой сбор, известняк, гнилую древесину или похожий ресурс, лаунчер останавливает автоквест, собирает недостающее через «Ремесло» и сдаёт задание. Монеты на это не тратятся. Раньше этап ждал игрока и мог простоять всю ночь. Если собрать не вышло, остальные активности продолжаются, а к оплоту лаунчер вернётся через 15 минут. Сбор прерывается ради «Зова» и кнопкой «Стоп». · Задание на сбор читается и после перезахода в игру, и когда оно стоит в списке заданий не первым: раньше лаунчер писал «Не удалось подтвердить актуальное задание» и «Игра отклонила безопасный перезапуск». · Одинаковое уведомление об остановке оплота приходит не чаще раза в два часа. · «Зов»: если к Гурену персонажа привело следование за группой, это больше не считается ошибкой пути. · При неподтверждённом закрытии игры уведомление показывает код причины.",
+  "sha256": "e298bde3b5a393dd1c754ef88c367ecbb975d9525e72275e029de9786f5e53cb",
+  "sizeBytes": 148000768,
+  "publishedAtUtc": "2027-01-02T09:38:40Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.97/experimental-history.json",
+  "notes": "859 · Башня: начальный этаж, число побед и границу можно менять всегда, когда персонаж в игре, даже если вкладка не подключена к башне или идёт общий сценарий; новый этаж сохраняется для следующего запуска. Раньше после остановки сценария вкладка оставалась в состоянии «Не подключено», а поля и «Старт» были заблокированы. Теперь она подключается снова сама, а «Старт» при необходимости сначала подключится и потом начнёт бой на выбранном этаже. · Фракции: если игра приняла задание с задержкой, лаунчер дольше ждёт ответа и проверяет такой заказ ещё раз после остальных. Раньше принятое задание оставалось несделанным.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.95",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.96/delta-2026.12.9.95-2026.12.9.96.json",
-      "fileName": "delta-2026.12.9.95-2026.12.9.96.json",
-      "sha256": "d13bf8f8655f3ba6283f348734c8015768a69044de9747a7f77316f0c9862e42"
+      "baseVersion": "2026.12.9.96",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.97/delta-2026.12.9.96-2026.12.9.97.json",
+      "fileName": "delta-2026.12.9.96-2026.12.9.97.json",
+      "sha256": "338e5cb04cdf28b31e9fe7f30277d615d391b57de8b1ae8ae5d64b7b0492d1ad"
     },
     {
-      "fileName": "delta-2026.12.9.94-2026.12.9.96.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.96/delta-2026.12.9.94-2026.12.9.96.json",
-      "sha256": "5eaaeb871ecd02127d584b9c65c93c79742bc3b01434965ffc9b1b15ea522b55",
+      "fileName": "delta-2026.12.9.95-2026.12.9.97.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.97/delta-2026.12.9.95-2026.12.9.97.json",
+      "sha256": "7a08bd9c16eda7bb3ebcc6dc839769906febc84527d7bb925003e2eaab937041",
+      "baseVersion": "2026.12.9.95"
+    },
+    {
+      "fileName": "delta-2026.12.9.94-2026.12.9.97.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.97/delta-2026.12.9.94-2026.12.9.97.json",
+      "sha256": "09a888e01ba2d60c6065a43ae9816c540bd1c2f5d7786e1bf72d9a8c1be41b7d",
       "baseVersion": "2026.12.9.94"
     },
     {
-      "fileName": "delta-2026.12.9.93-2026.12.9.96.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.96/delta-2026.12.9.93-2026.12.9.96.json",
-      "sha256": "61c9d86a9bcf7e31ec593451747dad2d0da33df6be241a839d24d8dfaf0f9c31",
+      "fileName": "delta-2026.12.9.93-2026.12.9.97.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.97/delta-2026.12.9.93-2026.12.9.97.json",
+      "sha256": "7fae6a26c50fa164673d78f642f612e54ae9917215fb2060715bc5e28f973876",
       "baseVersion": "2026.12.9.93"
-    },
-    {
-      "fileName": "delta-2026.12.9.92-2026.12.9.96.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.96/delta-2026.12.9.92-2026.12.9.96.json",
-      "sha256": "47332aee91598d2e0629e0656ab0cf312b15eaa0edf26d26e0e3423a608a3787",
-      "baseVersion": "2026.12.9.92"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.95",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.96/delta-2026.12.9.95-2026.12.9.96.json",
-    "fileName": "delta-2026.12.9.95-2026.12.9.96.json",
-    "sha256": "d13bf8f8655f3ba6283f348734c8015768a69044de9747a7f77316f0c9862e42"
+    "baseVersion": "2026.12.9.96",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.97/delta-2026.12.9.96-2026.12.9.97.json",
+    "fileName": "delta-2026.12.9.96-2026.12.9.97.json",
+    "sha256": "338e5cb04cdf28b31e9fe7f30277d615d391b57de8b1ae8ae5d64b7b0492d1ad"
   }
 }
