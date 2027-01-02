@@ -1,44 +1,44 @@
 {
   "channel": "experimental",
   "displayName": "Тестовая версия",
-  "version": "2026.12.9.98",
-  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.98/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
+  "version": "2026.12.9.99",
+  "installerUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.99/RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
   "fileName": "RevelationLauncherStandaloneInstaller-Experimental-RU.exe",
-  "sha256": "5ed5d9be645b6afb40c4d7444dfee1262007b89b72a585eea83b552a68e1d025",
-  "sizeBytes": 148105728,
-  "publishedAtUtc": "2027-01-02T11:18:48Z",
-  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.98/experimental-history.json",
-  "notes": "860 · Башня духов. Новая вкладка «Духи»: кнопка «Проверить духов» по очереди ставит сильнейших духов на место урона в коротких боях на лёгких пройденных этажах и сохраняет настоящий урон каждого; этажи лаунчер выбирает сам под силу персонажа, сундуки и привязки не трогает, уже измеренных духов повторно не проверяет. Там же список духов по урону и самые живучие для первого места. Автоподбор учитывает проверку и все обычные бои: урон каждого духа, урон состава целиком и то, с какими помощниками первый дух выживает. На первое место больше не попадает слабый дух вместо настоящего танка, а духи первого уровня не ставятся помощниками. Заведомо проигранный бой лаунчер обрывает примерно на 80–140-й секунде и сразу начинает заново, в прохождении и в фарме, в том числе с сохранённым составом; если не хватило совсем немного, состав повторяется, при явной нехватке меняется. История боёв не разрастается: хранится 600 боёв, редкие составы из неё не вытесняются, итоги всех составов остаются.",
+  "sha256": "2dbf5207717d4218567a7f536c229108f7fc54dfe22c7eb37b292895124aaaa6",
+  "sizeBytes": 148090368,
+  "publishedAtUtc": "2027-01-02T11:59:33Z",
+  "historyUrl": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.99/experimental-history.json",
+  "notes": "861 · Виджет во время боя в башне снова показывает этаж: раньше игра в бою сообщала этаж 0, и он пропадал. Там же теперь видно состав духов и сколько побед у персонажа на этом этаже за всё время. Место на диске: лаунчер сам удаляет журналы игровых сеансов и снимки для разбора вылетов, если им больше недели. Раньше они копились без ограничений и занимали до десятков гигабайт. Текущий сеанс и последние семь дней не трогаются. Настройки, пароли, лицензия, прогресс и история башни хранятся отдельно и не удаляются. Очистка идёт тихо, через три минуты после запуска лаунчера.",
   "deltas": [
     {
-      "baseVersion": "2026.12.9.97",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.98/delta-2026.12.9.97-2026.12.9.98.json",
-      "fileName": "delta-2026.12.9.97-2026.12.9.98.json",
-      "sha256": "3c7b54282435fd175077f144958d76b1d8b6ae504d45cceaf0180cd2a874d5be"
+      "baseVersion": "2026.12.9.98",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.99/delta-2026.12.9.98-2026.12.9.99.json",
+      "fileName": "delta-2026.12.9.98-2026.12.9.99.json",
+      "sha256": "439afe6e0d15ee98ca05f0523aae9b4ffe25e5ec628630e7860e8a79c1b55cad"
     },
     {
-      "fileName": "delta-2026.12.9.96-2026.12.9.98.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.98/delta-2026.12.9.96-2026.12.9.98.json",
-      "sha256": "2e551a43ad9a546b70de119466c0a805c22fc0af491154e2c0cec1db1b87aa4b",
+      "fileName": "delta-2026.12.9.97-2026.12.9.99.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.99/delta-2026.12.9.97-2026.12.9.99.json",
+      "sha256": "3d8491de8b8b41be26dd6e3d90f4bc14640a35aa00b511a6c7de17d77a97d7d9",
+      "baseVersion": "2026.12.9.97"
+    },
+    {
+      "fileName": "delta-2026.12.9.96-2026.12.9.99.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.99/delta-2026.12.9.96-2026.12.9.99.json",
+      "sha256": "6c0b1ee918f50c7d5f02fcfb1074255d324b0c9edaf9823cf4ba063039c542f7",
       "baseVersion": "2026.12.9.96"
     },
     {
-      "fileName": "delta-2026.12.9.95-2026.12.9.98.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.98/delta-2026.12.9.95-2026.12.9.98.json",
-      "sha256": "416a244f38c7cc2cf35b5cec595cb92daeb362106f7c0b2deddfd5bc0656c2f1",
+      "fileName": "delta-2026.12.9.95-2026.12.9.99.json",
+      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.99/delta-2026.12.9.95-2026.12.9.99.json",
+      "sha256": "19e633cf055c339019e03e623da986193aeb89a670e603603555acc88aa5a4e1",
       "baseVersion": "2026.12.9.95"
-    },
-    {
-      "fileName": "delta-2026.12.9.94-2026.12.9.98.json",
-      "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.98/delta-2026.12.9.94-2026.12.9.98.json",
-      "sha256": "9c6ed18718cfe18570d160c8e5ed384012a543cdd0c4885a512ad709ae7279ed",
-      "baseVersion": "2026.12.9.94"
     }
   ],
   "delta": {
-    "baseVersion": "2026.12.9.97",
-    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.98/delta-2026.12.9.97-2026.12.9.98.json",
-    "fileName": "delta-2026.12.9.97-2026.12.9.98.json",
-    "sha256": "3c7b54282435fd175077f144958d76b1d8b6ae504d45cceaf0180cd2a874d5be"
+    "baseVersion": "2026.12.9.98",
+    "url": "https://github.com/moz9/revelation-launcher-updates/releases/download/v2026.12.9.99/delta-2026.12.9.98-2026.12.9.99.json",
+    "fileName": "delta-2026.12.9.98-2026.12.9.99.json",
+    "sha256": "439afe6e0d15ee98ca05f0523aae9b4ffe25e5ec628630e7860e8a79c1b55cad"
   }
 }
